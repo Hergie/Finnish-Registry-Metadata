@@ -1,5 +1,7 @@
 # FOLK_ASLII Asuinliitto
 
+> ⚠️ **Withdrawn from Taika on 2026-11-30.** This dataset is no longer in Statistics Finland's current catalogue — it has typically been superseded by a newer vintage. It is kept here because FIONA projects run against the delivery frozen at permit time, so this may still be the metadata that matches your data. Confirm the vintage against the actual files in your project before relying on it.
+
 - **Identifier:** `FOLK_19872023_jua_aslii24_001.xml`
 - **DOI:** `_2017-03_2017-03-23_ain_0001`
 - **Temporal coverage:** 1987-12-31 - 2024-12-31

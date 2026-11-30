@@ -1,9 +1,9 @@
-# EDUC_ESIPERUS_KARK Esi- ja perusopetus 2020 - 2024
+# EDUC_ESIPERUS_K Esi- ja perusopetus 2020 - 2025
 
-- **Identifier:** `EDUC_20202024_jua_esiperusk_001.xml`
+- **Identifier:** `EDUC_20202025_jua_esiperusk_001.xml`
 - **DOI:** `work_2026-08_2026-08-13_ain_0001`
-- **Temporal coverage:** 2020-01-01 - 2024-12-31
-- **Published:** 2026-08-13
+- **Temporal coverage:** 2020-01-01 - 2025-12-31
+- **Published:** 2026-11-27
 - **Organisation:** Tilastokeskus
 - **Variable count:** 25
 - **Observation count:** —
@@ -30,7 +30,7 @@ educ_esiperus_2020_k
 educ_esiperus_2021_k 
 educ_esiperus_2022_k 
 educ_esiperus_2023_k 
-educ_esiperus_2024_k 
+educ_esiperus_2024_k educ_esiperus_2025_k 
 
 Opiskeluun liittyvät arkaluonteiset erityisopetustiedot ovat saatavilla erikseen. Näihin muuttujatietoihin myönnetään käyttöoikeus vain, jos tutkimuksellinen tarve on erityisen perusteltu. 
 
@@ -93,8 +93,8 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 | `sp` | Sukupuoli | — | sukupuoli_2_1970_01_01 | — |
 | `ain` | Lähdeaineisto | — | lahdeaineisto_1_2014_01_01 | — |
 | `klaji` | Koulutuslaji (2020-) | — | — | — |
-| `aikieli_k` | Äidinkieli, karkeistettu (2020-) | — | kieli_1_2010_11_15 | — |
-| `kansal_k` | Kansalaisuus, karkeistettu (2020-) | — | valtio_1_2012_01_01 | — |
+| `akieli_k` | Kieli | — | — | — |
+| `kansal_k` | Kansalaisuus | — | — | — |
 
 ### Variable definitions
 
@@ -268,23 +268,21 @@ Vuodesta 2020 alkaen:
 12 = Aikuisten perusopetus
 13 = Lisäopetus (10-luokka)
 
-#### `aikieli_k` — Äidinkieli, karkeistettu (2020-)
+#### `akieli_k` — Kieli
 
-**Classification:** kieli_1_2010_11_15
+Henkilön äidinkieli
 
-Opiskelijan äidinkieli 31.12. 
-2-kirjaiminen tunnus (ISO 639-standardi). Tieto ensisijaisesti VRK:n aineistosta. Puutteellisen henkilotunnuksen omaavilla oppilaitoksen ilmoittama tieto.
- 99 = ei tietoa.
- Karkeistettu tasolle suomi=1, ruotsi=2, muu=3.
+1 = suomi
+2 = ruotsi
+3 = muu
 
-#### `kansal_k` — Kansalaisuus, karkeistettu (2020-)
+#### `kansal_k` — Kansalaisuus
 
-**Classification:** valtio_1_2012_01_01
+Henkilön viimeisin kansalaisuustieto.
 
-Opiskelijan kansalaisuus vuoden lopussa.
-Tieto ensisijaisesti VRK:n aineistosta (ISO 3166-standardi). Puutteellisen henkilötunnuksen omaavilla oppilaitoksen ilmoittama tieto.
- 999=Ei tietoa.
- Karkeistettu tasolle suomi=1, muu Eurooppa=2, muu=3.
+1. Suomi
+2.Muu EU
+3.Muu
 
 ---
 

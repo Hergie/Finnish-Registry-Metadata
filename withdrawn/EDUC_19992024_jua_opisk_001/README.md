@@ -1,5 +1,7 @@
 # EDUC_OPISK Opiskelijat, v. 1999 - 2024
 
+> ⚠️ **Withdrawn from Taika on 2026-11-30.** This dataset is no longer in Statistics Finland's current catalogue — it has typically been superseded by a newer vintage. It is kept here because FIONA projects run against the delivery frozen at permit time, so this may still be the metadata that matches your data. Confirm the vintage against the actual files in your project before relying on it.
+
 - **Identifier:** `EDUC_19992024_jua_opisk_001.xml`
 - **DOI:** `he_201304_ain_Opiskelutekeilla`
 - **Temporal coverage:** 1999-01-01 - 2024-12-31

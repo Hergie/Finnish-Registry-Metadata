@@ -1,9 +1,9 @@
-# EDUC_ESIPERUS Esi- ja perusopetus 2020 - 2024
+# EDUC_ESIPERUS Esi- ja perusopetus 2020 - 2025
 
-- **Identifier:** `EDUC_20202024_jua_esiperus_001.xml`
+- **Identifier:** `EDUC_20202025_jua_esiperus_001.xml`
 - **DOI:** `he_201304_ain_Opiskelutekeilla`
-- **Temporal coverage:** 2020-01-01 - 2024-12-31
-- **Published:** 2025-12-18
+- **Temporal coverage:** 2020-01-01 - 2025-01-31
+- **Published:** 2026-11-27
 - **Organisation:** Tilastokeskus
 - **Variable count:** 25
 - **Observation count:** —
@@ -30,8 +30,7 @@ EDUC_ESIPERUS moduulin aineisto koostuu seuraavista tiedostoista:
 educ_esiperus_2020 
 educ_esiperus_2021 
 educ_esiperus_2022 
-educ_esiperus_2023 
-educ_esiperus_2024 
+educ_esiperus_2023  educ_esiperus_2024  educ_esiperus_2025 
 
 Opiskeluun liittyvät arkaluonteiset erityisopetustiedot ovat saatavilla erikseen. Näihin muuttujatietoihin myönnetään käyttöoikeus vain, jos tutkimuksellinen tarve on erityisen perusteltu. 
 
@@ -145,6 +144,7 @@ Ikä vuosina 31.12. Ikätieto on puutteellisen henkilötunnuksen omaavilla oppil
 Opiskelijan kansalaisuus vuoden lopussa.
 Tieto ensisijaisesti VRK:n aineistosta (ISO 3166-standardi). Puutteellisen henkilötunnuksen omaavilla oppilaitoksen ilmoittama tieto.
  999=Ei tietoa.
+ Karkeistettu tasolle suomi=1, muu Eurooppa=2, muu=3.
 
 #### `aikieli` — Äidinkieli (2020-)
 
@@ -153,6 +153,7 @@ Tieto ensisijaisesti VRK:n aineistosta (ISO 3166-standardi). Puutteellisen henki
 Opiskelijan äidinkieli 31.12.
 2-kirjaiminen tunnus (ISO 639-standardi). Tieto ensisijaisesti VRK:n aineistosta. Puutteellisen henkilotunnuksen omaavilla oppilaitoksen ilmoittama tieto.
  99 = ei tietoa.
+ Karkeistettu tasolle suomi=1, ruotsi=2, muu=3.
 
 #### `olosyys` — Kirjoilla 20.9
 

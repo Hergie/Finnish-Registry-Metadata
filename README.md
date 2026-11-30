@@ -1,6 +1,6 @@
 # Finnish Registry Metadata
 
-Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-11-23.
+Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-11-30.
 
 A scheduled GitHub Actions job checks Taika every Monday and commits only when something actually changed, so an older date here means upstream has been stable, not that the mirror has been abandoned. The [workflow runs](https://github.com/Hergie/Finnish-Registry-Metadata/actions/workflows/refresh-catalogue.yml) are the record of when checks happened.
 
@@ -30,7 +30,7 @@ So before relying on any definition in this archive:
 2. **If they differ, look in [`withdrawn/`](./withdrawn/README.md).** Superseded datasets are archived there rather than deleted, precisely so pinned projects keep their metadata. Each carries the date Taika dropped it.
 3. **Treat the data file as final authority.** If the metadata and the actual columns disagree, the file wins — check the real variable list before debugging your code.
 
-_18 superseded dataset(s) are currently archived in [`withdrawn/`](./withdrawn/README.md)._
+_23 superseded dataset(s) are currently archived in [`withdrawn/`](./withdrawn/README.md)._
 
 ## Usage
 
@@ -96,8 +96,8 @@ Do not hand-edit `raw/` or `datasets/` — both trees are regenerated.
 | `EDUC_1998_jua_opisk_001.xml` | EDUC_OPISK Opiskelijat, v. 1998 | 1998-01-01 - 1998-12-31 | 50 | — | [→](./datasets/EDUC_1998_jua_opisk_001/README.md) |
 | `EDUC_1998_jua_opiskk_001.xml` | EDUC_OPISK_KARK Opiskelijat, v. 1998 | — | 50 | — | [→](./datasets/EDUC_1998_jua_opiskk_001/README.md) |
 | `EDUC_19992003_jua_harekyo_001.xml` | EDUC_HAREK Yliopistojen hakurekisteritiedot 1999-2003 | 1999-01-01 - 2003-12-31 | 28 | — | [→](./datasets/EDUC_19992003_jua_harekyo_001/README.md) |
-| `EDUC_19992024_jua_opisk_001.xml` | EDUC_OPISK Opiskelijat, v. 1999 - 2024 | 1999-01-01 - 2024-12-31 | 86 | — | [→](./datasets/EDUC_19992024_jua_opisk_001/README.md) |
-| `EDUC_19992024_jua_opiskk_001.xml` | EDUC_OPISK_KARK Opiskelijat, v. 1999–2024 | — | 86 | — | [→](./datasets/EDUC_19992024_jua_opiskk_001/README.md) |
+| `EDUC_19992025_jua_opisk_001.xml` | EDUC_OPISK Opiskelijat 1999 - 2025 | 1999-01-01 - 2025-12-31 | 86 | — | [→](./datasets/EDUC_19992025_jua_opisk_001/README.md) |
+| `EDUC_19992025_jua_opiskk_001.xml` | EDUC_OPISK_K Opiskelijat v. 1999–2025 | — | 86 | — | [→](./datasets/EDUC_19992025_jua_opiskk_001/README.md) |
 | `EDUC_20002004_jua_harekamk_001.xml` | EDUC_HAREK Ammattikorkeakoulujen hakurekisteritiedot 2000-2004 | 2000-01-01 - 2004-12-31 | 200 | — | [→](./datasets/EDUC_20002004_jua_harekamk_001/README.md) |
 | `EDUC_20042009_jua_harekyo_001.xml` | EDUC_HAREK Yliopistojen hakurekisteritiedot 2004-2009 | 2004-01-01 - 2009-12-31 | 69 | — | [→](./datasets/EDUC_20042009_jua_harekyo_001/README.md) |
 | `EDUC_20052014_jua_harekamk_001.xml` | EDUC_HAREK Ammattikorkeakoulujen hakurekisteritiedot 2005-2014 | 2005-01-01 - 2014-12-31 | 351 | — | [→](./datasets/EDUC_20052014_jua_harekamk_001/README.md) |
@@ -119,8 +119,8 @@ Do not hand-edit `raw/` or `datasets/` — both trees are regenerated.
 | `EDUC_20182025_jua_koskitoinenlukioiboppiaine_001.xml` | EDUC_KOSKI_2ASTE - IB_lukio_oppiaine | — | 27 | — | [→](./datasets/EDUC_20182025_jua_koskitoinenlukioiboppiaine_001/README.md) |
 | `EDUC_20182025_jua_koskitoinennivel_001.xml` | EDUC_KOSKI_2ASTE -  Nivelvaihe | — | 28 | — | [→](./datasets/EDUC_20182025_jua_koskitoinennivel_001/README.md) |
 | `EDUC_20182025_jua_koskitoinenosaamisenhankkimistapa_001.xml` | EDUC_KOSKI_2ASTE -  Osaamisen_hankkimistapa | — | 11 | — | [→](./datasets/EDUC_20182025_jua_koskitoinenosaamisenhankkimistapa_001/README.md) |
-| `EDUC_20202024_jua_esiperus_001.xml` | EDUC_ESIPERUS Esi- ja perusopetus 2020 - 2024 | 2020-01-01 - 2024-12-31 | 25 | — | [→](./datasets/EDUC_20202024_jua_esiperus_001/README.md) |
-| `EDUC_20202024_jua_esiperusk_001.xml` | EDUC_ESIPERUS_KARK Esi- ja perusopetus 2020 - 2024 | 2020-01-01 - 2024-12-31 | 25 | — | [→](./datasets/EDUC_20202024_jua_esiperusk_001/README.md) |
+| `EDUC_20202025_jua_esiperus_001.xml` | EDUC_ESIPERUS Esi- ja perusopetus 2020 - 2025 | 2020-01-01 - 2025-01-31 | 25 | — | [→](./datasets/EDUC_20202025_jua_esiperus_001/README.md) |
+| `EDUC_20202025_jua_esiperusk_001.xml` | EDUC_ESIPERUS_K Esi- ja perusopetus 2020 - 2025 | 2020-01-01 - 2025-12-31 | 25 | — | [→](./datasets/EDUC_20202025_jua_esiperusk_001/README.md) |
 | `EDUC_2024_jua_VIRTA_001.xml` | EDUC_VIRTA Korkeakoulujen opiskelijarekisteri | - 2024-12-31 | 61 | — | [→](./datasets/EDUC_2024_jua_VIRTA_001/README.md) |
 | `EDUC_2024_jua_harek_001.xml` | EDUC_HAREK Korkeakoulujen hakutiedot, 2024 | 2024-01-01 - 2024-12-31 | 79 | — | [→](./datasets/EDUC_2024_jua_harek_001/README.md) |
 | `FIRMRDINNO_2018_jua_innovaatio_001.xml` | FIRM_RDINNO Innovaatiotutkimus 2018 (YA231) | 2016-01-01 - 2018-12-31 | 285 | 2,267 | [→](./datasets/FIRMRDINNO_2018_jua_innovaatio_001/README.md) |
@@ -219,11 +219,11 @@ Do not hand-edit `raw/` or `datasets/` — both trees are regenerated.
 | `FOLK_19832025_jua_muuttomaanosa26_001.xml` | FOLK_MUUTTO_MAANOSA Maanosatasoiset muuttotiedot | 1983-01-01 - 2025-12-31 | 25 | — | [→](./datasets/FOLK_19832025_jua_muuttomaanosa26_001/README.md) |
 | `FOLK_19832025_jua_muuttosuomimuu26_001.xml` | FOLK_MUUTTO_SUOMI_MUU Karkeat muuttotiedot tasolla Suomi/muu | 1983-01-01 - 2025-12-31 | 15 | — | [→](./datasets/FOLK_19832025_jua_muuttosuomimuu26_001/README.md) |
 | `FOLK_19872022_jua_tulo24_001.xml` | FOLK_TULO Tulotiedot | 1987-01-01 - 2024-12-31 | 34 | — | [→](./datasets/FOLK_19872022_jua_tulo24_001/README.md) |
-| `FOLK_19872023_jua_aslii24_001.xml` | FOLK_ASLII Asuinliitto | 1987-12-31 - 2024-12-31 | 17 | — | [→](./datasets/FOLK_19872023_jua_aslii24_001/README.md) |
 | `FOLK_19872023_jua_tkt26_001.xml` | FOLK_TKT Työssäkäynti | 1987-12-31 - 2023-12-31 | 48 | — | [→](./datasets/FOLK_19872023_jua_tkt26_001/README.md) |
 | `FOLK_19872023_jua_tyosu25_001.xml` | FOLK_JAKSOTIEDOT: työsuhde | 1987-01-01 - 2023-12-31 | 18 | — | [→](./datasets/FOLK_19872023_jua_tyosu25_001/README.md) |
 | `FOLK_19872024_jua_askun26_001.xml` | FOLK_ASKUN Asuntokunnat | 1987-12-31 - 2024-12-31 | 31 | — | [→](./datasets/FOLK_19872024_jua_askun26_001/README.md) |
 | `FOLK_19872024_jua_tutk26_001.xml` | FOLK_TUTK Tutkinnot | 1987-12-31 - 2024-12-31 | 22 | — | [→](./datasets/FOLK_19872024_jua_tutk26_001/README.md) |
+| `FOLK_19872025_jua_aslii26_001.xml` | FOLK asuinliitot | 1987-12-31 - 2025-12-31 | 17 | — | [→](./datasets/FOLK_19872025_jua_aslii26_001/README.md) |
 | `FOLK_19872025_jua_perh26_001.xml` | FOLK_PERH Perhe | 1987-01-01 - 2025-12-31 | 15 | — | [→](./datasets/FOLK_19872025_jua_perh26_001/README.md) |
 | `FOLK_19872025_jua_perus26_001.xml` | FOLK_PERUS Perustieto | 1987-01-01 - 2025-12-31 | 61 | — | [→](./datasets/FOLK_19872025_jua_perus26_001/README.md) |
 | `FOLK_19912023_jua_sijoi24_001.xml` | FOLK_JAKSOTIEDOT: sijoitetut | 1991-01-01 - 2024-12-31 | 7 | — | [→](./datasets/FOLK_19912023_jua_sijoi24_001/README.md) |

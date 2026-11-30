@@ -1,9 +1,9 @@
-# EDUC_OPISK_KARK Opiskelijat, v. 1999–2024
+# EDUC_OPISK_K Opiskelijat v. 1999–2025
 
-- **Identifier:** `EDUC_19992024_jua_opiskk_001.xml`
+- **Identifier:** `EDUC_19992025_jua_opiskk_001.xml`
 - **DOI:** `aop_2026-09_2026-09-08_ain_0005`
 - **Temporal coverage:** —
-- **Published:** 2026-09-08
+- **Published:** 2026-11-27
 - **Organisation:** Tilastokeskus
 - **Variable count:** 86
 - **Observation count:** —
@@ -12,9 +12,9 @@
 
 ## Description
 
-EDUC_OPISK_KARK-valmisaineisto sisältää tietoja muun muassa henkilöiden demografisista taustatekijöistä, oppilaitoksista, koulutus- ja opiskelumuodoista, suoritetuista opintoviikoista ja -pisteistä sekä koulutuslajeista.
+EDUC_OPISK_K-valmisaineisto sisältää tietoja muun muassa henkilöiden demografisista taustatekijöistä, oppilaitoksista, koulutus- ja opiskelumuodoista, suoritetuista opintoviikoista ja -pisteistä sekä koulutuslajeista.
 
-Tämä aineistokuvaus koskee vuosien 1999–2024 vuositiedostoja. EDUC_OPISK_KARK-aineistosta on erilliset kuvaukset edeltävien vuosien vuositiedostoille 1995, 1996, 1997 ja 1998. 
+Tämä aineistokuvaus koskee vuosien 1999–2025 vuositiedostoja. EDUC_OPISK_K-aineistosta on erilliset kuvaukset edeltävien vuosien vuositiedostoille 1995, 1996, 1997 ja 1998. 
 
 <b> Valmisaineiston tarkentava nimi </b> 
 Opiskelijoiden tiedot lukiokoulutuksessa, ammatillisessa koulutuksessa, oppisopimuskoulutuksessa ja ammattikorkeakoulu- ja yliopistokoulutuksessa kirjoilla olleista, sisältäen kansalaisuus-, kieli- ja opintotietoja.
@@ -98,7 +98,7 @@ Aineistosta on erikseen saatavilla myös arkaluonteisia erityisopetukseen liitty
 Tutustu valmisaineistojen <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/tutkimusaineistot/valmisaineistot/valmisaineistojen-paivitysaikataulu">  päivitysaikatauluun</a>. 
 
 <b> Aineiston käyttö ja tilaaminen </b> 
-EDUC_OPISK_KARK-valmisaineisto on tarkoitettu käytettäväksi FIONA-etäpalvelun kautta, ja se on linkitettävissä muihin henkilövalmisaineistoihin suojatun henkilönumeron avulla. 
+EDUC_OPISK_K-valmisaineisto on tarkoitettu käytettäväksi FIONA-etäpalvelun kautta, ja se on linkitettävissä muihin henkilövalmisaineistoihin suojatun henkilönumeron avulla. 
 
 Mikäli tutkimushankkeen tarve kohdistuu tarkkoihin kansalaisuus- ja äidinkielitietoihin, voi se hakea käyttöönsä EDUC_OPISK-valmisaineistoa, joka sisältää muuten samat muuttujat, mutta kansalaisuus- ja äidinkielitiedot ovat tarkalla tasolla. EDUC_OPISK-aineiston käyttöön saaminen edellyttää vahvoja tutkimuksellisia perusteita.
 Valmisaineiston voi tilata tutkimuksen kohdejoukolle ja tarvittavalta ajanjaksolta. Kokonaisaineiston (kaikki muuttujat koko populaatiosta ja kaikilta saatavilla olevilta vuosilta) käyttöoikeus myönnetään vain, jos tutkimuksellinen tarve sitä erityisesti edellyttää. Lisäksi aineistosta voi tilata räätälöidyn version, joka sisältää vain osan muuttujista. 
@@ -132,7 +132,7 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 | `avo` | Hyväksytty avoimen yliopiston opintojen perusteella (yliopistokoulutus) | — | opiskelija_2_2016_01_01 | — |
 | `tuotanto` | Tuotantopainotteinen koulutus (ammattikorkeakoulukoulutus) | — | — | — |
 | `tdk` | Tiedekunta/osasto (yliopistokoulutus) | — | — | — |
-| `fuksi` | Uusi yliopisto-opiskelija | — | opiskelija_3_2016_01_01 | E4 Yliopistokoulutus, E Lähdeaineistojen omat muuttujat |
+| `fuksi` | Uusi yliopisto-opiskelija | — | opiskelija_3_2016_01_01 | E Lähdeaineistojen omat muuttujat, E4 Yliopistokoulutus |
 | `ltopo` | Pätevyyteen tähtäävät opinnot | — | opiskelu_5_2016_01_01 | — |
 | `tilmaa` | Maksullisen tilauskoulutuksen sijaintimaa (ammattikorkeakoulukoulutus) | — | valtio_1_2012_01_01 | — |
 | `rahlahde` | Opiskelijan rahoitustausta (ammattikorkeakoulukoulutus) | — | opiskelija_4_2018_01_01 | — |
@@ -187,8 +187,6 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 | `alvv` | Tutkinnon aloittamisvuosi/kirjoilletulovuosi (1997-) | — | — | — |
 | `olotamm` | Kirjoilla 20.1. (1999-) | — | kirjoilla_4_2016_01_01 | — |
 | `olosyys` | Kirjoilla 20.9 (1999-) | — | kirjoilla_3_2018_01_01 | — |
-| `aikieli_k` | Äidinkieli (1999-) | — | kieli_1_2010_11_15 | — |
-| `kansal_k` | Kansalaisuus_k (1999-) | — | valtio_1_2012_01_01 | — |
 | `ika` | Ikä tilastovuoden lopussa | — | — | — |
 | `sp` | Sukupuoli | — | sukupuoli_2_1970_01_01 | — |
 | `oplu` | Opiskelun luonne | — | oplu_3_2018_01_01 | — |
@@ -197,6 +195,8 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 | `ain` | Lähdeaineisto | — | lahdeaineisto_1_2014_01_01 | — |
 | `hid_e` | Suojattu henkilön yksilöivä tunniste | — | — | — |
 | `vuosi` | Aineistovuosi | — | — | — |
+| `aikieli_k` | Kieli | — | — | — |
+| `kansal_k` | Kansalaisuus | — | — | — |
 
 ### Variable definitions
 
@@ -358,7 +358,7 @@ Vastaava tieto vuonna 1995 muuttujassa TIED eri luokituksella.
 
 #### `fuksi` — Uusi yliopisto-opiskelija
 
-**Classification:** opiskelija_3_2016_01_01 · **Group:** E4 Yliopistokoulutus, E Lähdeaineistojen omat muuttujat
+**Classification:** opiskelija_3_2016_01_01 · **Group:** E Lähdeaineistojen omat muuttujat, E4 Yliopistokoulutus
 
 Uusi/vanha yliopisto-opiskelija. Tietoja vuodesta 2013 alkaen.
 0 = Vanha, ennen tilastovuotta kirjoittautunut opiskelija
@@ -861,24 +861,6 @@ Osa klaji=54 arvoista saa olosyys-muuttujalla arvon 2.
 Vuodesta 2018 tieto on kaikilla oppilaitosmuotoisen ammatillisen koulutuksen opiskelijoilla, aiemmin vain opetussuunnitelmaperusteisen koulutuksen opiskelijoilla. Oppisopimuskoulutus tilastoidaan kuten aikaisempinakin vuosina.
 Tieto vuosina 1997-1998 muuttujassa LASNAS.
 
-#### `aikieli_k` — Äidinkieli (1999-)
-
-**Classification:** kieli_1_2010_11_15
-
-Opiskelijan äidinkieli 31.12. Tieto ensisijaisesti VRK:n aineistosta. Puutteellisen henkilötunnuksen omaavilla oppilaitoksen ilmoittama tieto.
-1 = suomi
-2 = ruotsi
-3 = muu
-99 = ei tietoa
-
-#### `kansal_k` — Kansalaisuus_k (1999-)
-
-**Classification:** valtio_1_2012_01_01
-
-Opiskelijan kansalaisuus vuoden lopussa. Tieto ensisijaisesti VRK:n aineistosta (ISO 3166-standardi). Puutteellisen henkilötunnuksen omaavilla oppilaitoksen ilmoittama tieto. 999=Ei tietoa.
-• Kansalaisuus 1 =  suomi, 2 = muu
-• Äidinkieli 1 = suomi, 2 = ruotsi 3 = muu
-
 #### `ika` — Ikä tilastovuoden lopussa
 
 Ikä vuosina 31.12. Ikätieto on puutteellisen henkilötunnuksen omaavilla oppilaitoksen ilmoittama tieto. Tiedot vuodesta 1995 alkaen.
@@ -1003,6 +985,19 @@ Viiteajankohdat:
   * 20.9. 
 * Yliopistokoulutus 1995-2001 
   * 31.12. sisältäen syksyllä tutkinnon suorittaneet
+
+#### `aikieli_k` — Kieli
+
+Henkilön äidinkieli
+1 = suomi
+2 = ruotsi
+3 = muu
+
+#### `kansal_k` — Kansalaisuus
+
+1. Suomi
+2.Muu EU
+3.Muu
 
 ---
 
