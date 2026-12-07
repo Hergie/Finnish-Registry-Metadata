@@ -11,7 +11,7 @@
     {
       "identifier": "DemAloitusAito",
       "variablename": "Aloituksen aitouskoodi, kyllä/ei",
-      "conceptdef": "Aloituksen aitouskoodi, kyllä/ei. Luokitus ei täsmällisesti vastaa kuvauksessa esitettyä.\n\nTyhjä arvo viittaa aloitukseen, joka ei ole yhdistynyt automaattisessa aitouksien tarkistuksissa muihin yrityksiin, joten niitä voi pitää aitoina aloituksina.\n\nArvo 0 viittaa epäaitoon aloitukseen. Mikäli yritys yhdistyy potentiaaliseen edeltäjään, on muuttujassa SDemEdeltaja tämän yrityksen yritysID. Mikäli SDemEdeltäjä on tyhjä, potentiaalisia edeltäjiä on useita (esim. fuusiotilanne), aloitusmuoto on väärä tai aloittaneella yrityksellä on voimassa konsernisuhde aloitusvuonna.\n\nArvo 1 viittaa aitoon aloitukseen, joka on automaattisessa tai manuaalisessa tarkistuksessa todettu aidoksi. Automaattisessa tarkistuksessa yritys on yhdistynyt toisiin yksiköihin, mutta aloitus on katsottu aidoksi.",
+      "conceptdef": "Aloituksen aitouskoodi, kyllä/ei. Luokitus ei täsmällisesti vastaa kuvauksessa esitettyä.\n\nTyhjä arvo viittaa aloitukseen, joka ei ole yhdistynyt automaattisessa aitouksien tarkistuksissa muihin yrityksiin, joten niitä voi pitää aitoina aloituksina.\n\nArvo 0 viittaa epäaitoon aloitukseen. Mikäli yritys yhdistyy potentiaaliseen edeltäjään, on muuttujassa demedeltaja_s tämän yrityksen yritysID. Mikäli demedeltaja_s on tyhjä, potentiaalisia edeltäjiä on useita (esim. fuusiotilanne), aloitusmuoto on väärä tai aloittaneella yrityksellä on voimassa konsernisuhde aloitusvuonna.\n\nArvo 1 viittaa aitoon aloitukseen, joka on automaattisessa tai manuaalisessa tarkistuksessa todettu aidoksi. Automaattisessa tarkistuksessa yritys on yhdistynyt toisiin yksiköihin, mutta aloitus on katsottu aidoksi.",
       "measunit": null,
       "classification": "vast_vaihtoehdo_69_2012_01_01",
       "variablegroups": "luokitus"
@@ -27,7 +27,7 @@
     {
       "identifier": "DemLopetusAito",
       "variablename": "Lopetuksen aitouskoodi, kyllä/ei",
-      "conceptdef": "Lopetuksen aitouskoodi, kyllä/ei. \n\nTyhjä arvo viittaa aitoon lopetukseen, jossa yritys aidosti lopettaa, eikä yhdisty automaattisessa tarkistuksessa muihin yksiköihin.\n\nArvo 0 viittaa epäaitoon lopetukseen, jossa yritys ei aidosti lopeta toimintaansa tuotannontekijöiden yhdistelmänä, vaan liiketoiminta jatkuu oletettavasti jossakin muussa yrityksessä. Mikäli SDemSeuraaja - muuttuja on tyhjä, potentiaalisia seuraajia on useita eikä seuraajaa voida määrittää. Mikäli SDemSeuraaja - muuttuja ei ole tyhjä, potentiaalinen seuraaja on tunnistettu.\n\nArvo 1 viittaa aitoon lopetukseen, jossa yritys lopettaa toimintansa. Lopetuksen aitous on tarkistettu automaattisesti tai manuaalisesti, mutta lopetus on todettu aidoksi.\n",
+      "conceptdef": "Lopetuksen aitouskoodi, kyllä/ei. \n\nTyhjä arvo viittaa aitoon lopetukseen, jossa yritys aidosti lopettaa, eikä yhdisty automaattisessa tarkistuksessa muihin yksiköihin.\n\nArvo 0 viittaa epäaitoon lopetukseen, jossa yritys ei aidosti lopeta toimintaansa tuotannontekijöiden yhdistelmänä, vaan liiketoiminta jatkuu oletettavasti jossakin muussa yrityksessä. Mikäli demseuraaja_s - muuttuja on tyhjä, potentiaalisia seuraajia on useita eikä seuraajaa voida määrittää. Mikäli demseuraaja_s - muuttuja ei ole tyhjä, potentiaalinen seuraaja on tunnistettu.\n\nArvo 1 viittaa aitoon lopetukseen, jossa yritys lopettaa toimintansa. Lopetuksen aitous on tarkistettu automaattisesti tai manuaalisesti, mutta lopetus on todettu aidoksi.\n",
       "measunit": null,
       "classification": "vast_vaihtoehdo_69_2012_01_01",
       "variablegroups": "luokitus"
@@ -57,7 +57,7 @@
       "variablegroups": "tunnistetiedot, ohjaustiedot"
     },
     {
-      "identifier": "syritysid",
+      "identifier": "yritysid_s",
       "variablename": "Suojattu yritys-ID, yrityksen tunnus",
       "conceptdef": "Suojattu yritys-ID, yrityksen tunnus, generoitu / annettu Tilastokeskuksessa, käytössä muissa yritysaineistoissa vuodesta 2013 lähtien.",
       "measunit": null,
@@ -65,7 +65,7 @@
       "variablegroups": "tunnus"
     },
     {
-      "identifier": "syrtun",
+      "identifier": "yrtun_s",
       "variablename": "Suojattu yritystunnus",
       "conceptdef": "Yritystunnus puuttuu kunnallisilta liikelaitoksilta.",
       "measunit": null,
@@ -73,7 +73,7 @@
       "variablegroups": null
     },
     {
-      "identifier": "SDemSeuraaja",
+      "identifier": "demseuraaja_s",
       "variablename": "Seuraajayrityksen suojattu yritysID",
       "conceptdef": "Seuraajayrityksen suojattu yritysID, mikäli lopettaneelle yritykselle on pystytty tunnistamaan yksi yritysID joka on potentiaalinen jatkaja. Potentiaalisia seuraajia ei saa olla useita. Seuraajaksi valitaan ensisijaisesti hallinnollisesta aineistosta löydetty yritys. Mikäli yritys yhdistyy osoitteen ja toimialan perusteella toiseen yritykseen, saa samassa osoitteessa olla korkeintaan kolme yritystä, jotta kyseessä voi olla edeltäjä - jatkaja -pari.",
       "measunit": null,
@@ -81,7 +81,7 @@
       "variablegroups": "tunnus"
     },
     {
-      "identifier": "SDemEdeltaja",
+      "identifier": "demedeltaja_s",
       "variablename": "Edeltäjäyrityksen suojattu yritysID",
       "conceptdef": "Edeltäjäyrityksen suojattu yritysID. Potentiaalisia edeltäjiä ei saa olla useita. Edeltäjäksi valitaan ensisijaisesti hallinnollisesta aineistosta löydetty yritys. Mikäli yritys yhdistyy osoitteen ja toimialan perusteella toiseen yritykseen, saa samassa osoitteessa olla korkeintaan kolme yritystä, jotta kyseessä voi olla edeltäjä - jatkaja -pari. Yritykset, joilla on voimassa oleva konsernisuhde aloitusvuonna, merkitään epäaidoiksi aloituksiksi ilman edeltäjää. Vastaavasti toimitaan määrättyjen oikeudellisten yksiköiden hallinnollisten aloitusmuotojen kanssa.",
       "measunit": null,
@@ -89,17 +89,17 @@
       "variablegroups": "tunnus"
     },
     {
-      "identifier": "sdemseuyrtun",
+      "identifier": "demseuyrtun_s",
       "variablename": "Suojattu seuraajan yritystunnus",
-      "conceptdef": "Ks. sdemseuraaja-muuttujan kuvaus",
+      "conceptdef": "Ks. demseuraaja_s-muuttujan kuvaus",
       "measunit": null,
       "classification": null,
       "variablegroups": null
     },
     {
-      "identifier": "sdemedyrtun",
+      "identifier": "demedyrtun_s",
       "variablename": "Suojattu edeltäjän yritystunnus",
-      "conceptdef": "ks. sdemedeltaja-muuttujan kuvaus",
+      "conceptdef": "ks. demedeltaja_s-muuttujan kuvaus",
       "measunit": null,
       "classification": null,
       "variablegroups": null

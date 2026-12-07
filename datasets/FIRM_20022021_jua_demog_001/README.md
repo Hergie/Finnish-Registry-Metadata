@@ -1,9 +1,9 @@
-# Yritysten demografiatiedot
+# FIRM_DEMOG Yritysten demografiatiedot
 
 - **Identifier:** `FIRM_20022021_jua_demog_001.xml`
 - **DOI:** `yty_201300_vaa_demografia_001`
-- **Temporal coverage:** 2002-01-01 - 2021-12-31
-- **Published:** 2023-09-11
+- **Temporal coverage:** 2002-01-01 - 2023-12-31
+- **Published:** 2026-11-30
 - **Organisation:** Tilastokeskus
 - **Variable count:** 13
 - **Observation count:** —
@@ -13,7 +13,7 @@
 
 ## Description
 
-Yritystietovaraston (YTY) demografia-taulun tiedot on suojattu tutkimuskäyttöön. Aineisto sisältää yritysten demografiatietoja vuosilta 2002-2021. Vanhempien vuosien tiedot on konvertoitu vanhasta yritysrekisterijärjestelmästä (-2012 asti). Laatu paranee tietojärjestelmäuudistuksen myötä vuodesta 2013 lähtien. Tiedot voivat päivittyä myös takautuvasti tietojen vuosipäivityksen yhteydessä. 
+Yritystietovaraston (YTY) demografia-taulun tiedot on suojattu tutkimuskäyttöön. Aineisto sisältää yritysten demografiatietoja vuosilta 2002-2023. Vanhempien vuosien tiedot on konvertoitu vanhasta yritysrekisterijärjestelmästä (-2012 asti). Laatu paranee tietojärjestelmäuudistuksen myötä vuodesta 2013 lähtien. Tiedot voivat päivittyä myös takautuvasti tietojen vuosipäivityksen yhteydessä. 
 
 Aloitusten ja lopetusten aitouksia tarkistava prosessi käy karkeaa päättelyä soveltaen läpi kaikki yritystietovaraston yksiköt. Myös julkisen sektorin yksiköt ovat mukana. Automaattisen tarkistuksen lisäksi noin 100 aloitusta ja lopetusta yhteensä on tarkistettu vuosittain käsin. Viime vuosina noin yli 20 henkilön aloitukset on tarkistettu käsin. Tarvittaessa tarkistuksessa käytetään hallinnollisia lähteitä apuna, esim. VILMTK-verohallinnon vuosi-ilmoitusaineistoa.
 
@@ -32,12 +32,12 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 | `tilaDemografia` | Demografiatiedon tila -koodi | — | demogtila_2_2012_01_01 | luokitus |
 | `lopEnnakollinen` | Lopetuksen ennakollisuuskoodi (kyllä/ei -ennakko) | — | vast_vaihtoehdo_69_2012_01_01 | luokitus |
 | `versioID` | VersioID | — | — | tunnistetiedot, ohjaustiedot |
-| `syritysid` | Suojattu yritys-ID, yrityksen tunnus | — | — | tunnus |
-| `syrtun` | Suojattu yritystunnus | — | — | — |
-| `SDemSeuraaja` | Seuraajayrityksen suojattu yritysID | — | — | tunnus |
-| `SDemEdeltaja` | Edeltäjäyrityksen suojattu yritysID | — | — | tunnus |
-| `sdemseuyrtun` | Suojattu seuraajan yritystunnus | — | — | — |
-| `sdemedyrtun` | Suojattu edeltäjän yritystunnus | — | — | — |
+| `yritysid_s` | Suojattu yritys-ID, yrityksen tunnus | — | — | tunnus |
+| `yrtun_s` | Suojattu yritystunnus | — | — | — |
+| `demseuraaja_s` | Seuraajayrityksen suojattu yritysID | — | — | tunnus |
+| `demedeltaja_s` | Edeltäjäyrityksen suojattu yritysID | — | — | tunnus |
+| `demseuyrtun_s` | Suojattu seuraajan yritystunnus | — | — | — |
+| `demedyrtun_s` | Suojattu edeltäjän yritystunnus | — | — | — |
 
 ### Variable definitions
 
@@ -53,7 +53,7 @@ Aloituksen aitouskoodi, kyllä/ei. Luokitus ei täsmällisesti vastaa kuvauksess
 
 Tyhjä arvo viittaa aloitukseen, joka ei ole yhdistynyt automaattisessa aitouksien tarkistuksissa muihin yrityksiin, joten niitä voi pitää aitoina aloituksina.
 
-Arvo 0 viittaa epäaitoon aloitukseen. Mikäli yritys yhdistyy potentiaaliseen edeltäjään, on muuttujassa SDemEdeltaja tämän yrityksen yritysID. Mikäli SDemEdeltäjä on tyhjä, potentiaalisia edeltäjiä on useita (esim. fuusiotilanne), aloitusmuoto on väärä tai aloittaneella yrityksellä on voimassa konsernisuhde aloitusvuonna.
+Arvo 0 viittaa epäaitoon aloitukseen. Mikäli yritys yhdistyy potentiaaliseen edeltäjään, on muuttujassa demedeltaja_s tämän yrityksen yritysID. Mikäli demedeltaja_s on tyhjä, potentiaalisia edeltäjiä on useita (esim. fuusiotilanne), aloitusmuoto on väärä tai aloittaneella yrityksellä on voimassa konsernisuhde aloitusvuonna.
 
 Arvo 1 viittaa aitoon aloitukseen, joka on automaattisessa tai manuaalisessa tarkistuksessa todettu aidoksi. Automaattisessa tarkistuksessa yritys on yhdistynyt toisiin yksiköihin, mutta aloitus on katsottu aidoksi.
 
@@ -69,7 +69,7 @@ Lopetuksen aitouskoodi, kyllä/ei.
 
 Tyhjä arvo viittaa aitoon lopetukseen, jossa yritys aidosti lopettaa, eikä yhdisty automaattisessa tarkistuksessa muihin yksiköihin.
 
-Arvo 0 viittaa epäaitoon lopetukseen, jossa yritys ei aidosti lopeta toimintaansa tuotannontekijöiden yhdistelmänä, vaan liiketoiminta jatkuu oletettavasti jossakin muussa yrityksessä. Mikäli SDemSeuraaja - muuttuja on tyhjä, potentiaalisia seuraajia on useita eikä seuraajaa voida määrittää. Mikäli SDemSeuraaja - muuttuja ei ole tyhjä, potentiaalinen seuraaja on tunnistettu.
+Arvo 0 viittaa epäaitoon lopetukseen, jossa yritys ei aidosti lopeta toimintaansa tuotannontekijöiden yhdistelmänä, vaan liiketoiminta jatkuu oletettavasti jossakin muussa yrityksessä. Mikäli demseuraaja_s - muuttuja on tyhjä, potentiaalisia seuraajia on useita eikä seuraajaa voida määrittää. Mikäli demseuraaja_s - muuttuja ei ole tyhjä, potentiaalinen seuraaja on tunnistettu.
 
 Arvo 1 viittaa aitoon lopetukseen, jossa yritys lopettaa toimintansa. Lopetuksen aitous on tarkistettu automaattisesti tai manuaalisesti, mutta lopetus on todettu aidoksi.
 
@@ -96,35 +96,35 @@ Lopetuksen ennakollisuuskoodi (kyllä 1/ei 0 -ennakko). Luokitus ei välttämät
 
 YTY-tietovaraston demografia-taulun versioID.
 
-#### `syritysid` — Suojattu yritys-ID, yrityksen tunnus
+#### `yritysid_s` — Suojattu yritys-ID, yrityksen tunnus
 
 **Group:** tunnus
 
 Suojattu yritys-ID, yrityksen tunnus, generoitu / annettu Tilastokeskuksessa, käytössä muissa yritysaineistoissa vuodesta 2013 lähtien.
 
-#### `syrtun` — Suojattu yritystunnus
+#### `yrtun_s` — Suojattu yritystunnus
 
 Yritystunnus puuttuu kunnallisilta liikelaitoksilta.
 
-#### `SDemSeuraaja` — Seuraajayrityksen suojattu yritysID
+#### `demseuraaja_s` — Seuraajayrityksen suojattu yritysID
 
 **Group:** tunnus
 
 Seuraajayrityksen suojattu yritysID, mikäli lopettaneelle yritykselle on pystytty tunnistamaan yksi yritysID joka on potentiaalinen jatkaja. Potentiaalisia seuraajia ei saa olla useita. Seuraajaksi valitaan ensisijaisesti hallinnollisesta aineistosta löydetty yritys. Mikäli yritys yhdistyy osoitteen ja toimialan perusteella toiseen yritykseen, saa samassa osoitteessa olla korkeintaan kolme yritystä, jotta kyseessä voi olla edeltäjä - jatkaja -pari.
 
-#### `SDemEdeltaja` — Edeltäjäyrityksen suojattu yritysID
+#### `demedeltaja_s` — Edeltäjäyrityksen suojattu yritysID
 
 **Group:** tunnus
 
 Edeltäjäyrityksen suojattu yritysID. Potentiaalisia edeltäjiä ei saa olla useita. Edeltäjäksi valitaan ensisijaisesti hallinnollisesta aineistosta löydetty yritys. Mikäli yritys yhdistyy osoitteen ja toimialan perusteella toiseen yritykseen, saa samassa osoitteessa olla korkeintaan kolme yritystä, jotta kyseessä voi olla edeltäjä - jatkaja -pari. Yritykset, joilla on voimassa oleva konsernisuhde aloitusvuonna, merkitään epäaidoiksi aloituksiksi ilman edeltäjää. Vastaavasti toimitaan määrättyjen oikeudellisten yksiköiden hallinnollisten aloitusmuotojen kanssa.
 
-#### `sdemseuyrtun` — Suojattu seuraajan yritystunnus
+#### `demseuyrtun_s` — Suojattu seuraajan yritystunnus
 
-Ks. sdemseuraaja-muuttujan kuvaus
+Ks. demseuraaja_s-muuttujan kuvaus
 
-#### `sdemedyrtun` — Suojattu edeltäjän yritystunnus
+#### `demedyrtun_s` — Suojattu edeltäjän yritystunnus
 
-ks. sdemedeltaja-muuttujan kuvaus
+ks. demedeltaja_s-muuttujan kuvaus
 
 ---
 

@@ -1,6 +1,6 @@
 # Finnish Registry Metadata
 
-Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-11-30.
+Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-12-07.
 
 A scheduled GitHub Actions job checks Taika every Monday and commits only when something actually changed, so an older date here means upstream has been stable, not that the mirror has been abandoned. The [workflow runs](https://github.com/Hergie/Finnish-Registry-Metadata/actions/workflows/refresh-catalogue.yml) are the record of when checks happened.
 
@@ -152,7 +152,7 @@ Do not hand-edit `raw/` or `datasets/` — both trees are regenerated.
 | `FIRM_2000_jua_rd_001.xml` | FIRM_RDINNO Yritysten tutkimus ja kehittäminen 2000 (YA231) | 2000-01-01 - 2000-12-31 | 284 | 3,590 | [→](./datasets/FIRM_2000_jua_rd_001/README.md) |
 | `FIRM_20012006_jua_gvc_001.xml` | FIRM_GVC Toimintojen ulkoistaminen ja siirtäminen ulkomaille -kyselyn aineisto 2001–2006 (International Sourcing -hanke) | 2001-01-01 - 2006-12-31 | 279 | 1,653 | [→](./datasets/FIRM_20012006_jua_gvc_001/README.md) |
 | `FIRM_2001_jua_rd_001.xml` | FIRM_RDINNO Yritysten tutkimus ja kehittäminen 2001 (YA231) | 2001-01-01 - 2001-12-31 | 285 | 3,847 | [→](./datasets/FIRM_2001_jua_rd_001/README.md) |
-| `FIRM_20022021_jua_demog_001.xml` | Yritysten demografiatiedot | 2002-01-01 - 2021-12-31 | 13 | — | [→](./datasets/FIRM_20022021_jua_demog_001/README.md) |
+| `FIRM_20022021_jua_demog_001.xml` | FIRM_DEMOG Yritysten demografiatiedot | 2002-01-01 - 2023-12-31 | 13 | — | [→](./datasets/FIRM_20022021_jua_demog_001/README.md) |
 | `FIRM_2003_jua_rd_001.xml` | FIRM_RDINNO Yritysten tutkimus ja kehittäminen 2003 (YA231) | 2003-01-01 - 2004-12-31 | 279 | 4,139 | [→](./datasets/FIRM_2003_jua_rd_001/README.md) |
 | `FIRM_2004_jua_rd_001.xml` | FIRM_RDINNO Yritysten tutkimus ja kehittäminen 2004 (YA231) | 2004-01-01 - 2004-12-31 | 291 | 3,737 | [→](./datasets/FIRM_2004_jua_rd_001/README.md) |
 | `FIRM_2005_jua_rd_001.xml` | FIRM_RDINNO Yritysten tutkimus ja kehittäminen 2005 (YA231) | 2005-01-01 - 2005-12-31 | 291 | 3,908 | [→](./datasets/FIRM_2005_jua_rd_001/README.md) |
