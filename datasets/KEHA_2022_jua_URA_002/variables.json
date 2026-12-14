@@ -6,7 +6,7 @@
       "conceptdef": "Tilastokeskuksessa muodostettu suojattu henkilön yksilöivä tunniste, joka on sama kaikissa henkilövalmisaineistoissa. Yhtenäisesti suojattu hid_e -tunnus mahdollistaa henkilöä koskevien tietojen yhdistämisen eri vuosien ja aineistojen välillä.",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Kaikkien_kielitaito, Maahanmuuttajien_kielitaito, Palkkatukipaikat, Palvelulinja, Sanssikortti, Suunnitelmat, Tyotarjoukset, Yhteydenottotavat"
+      "variablegroups": "Yhteydenottotavat, Tyotarjoukset, Suunnitelmat, Sanssikortti, Palvelulinja, Palkkatukipaikat, Maahanmuuttajien_kielitaito, Kaikkien_kielitaito"
     },
     {
       "identifier": "yrtun_s",
@@ -14,7 +14,7 @@
       "conceptdef": null,
       "measunit": null,
       "classification": null,
-      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
+      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
     },
     {
       "identifier": "syntyv",
@@ -54,7 +54,7 @@
       "conceptdef": "Tarjotun työn ammatti : Työnhakijan ammatin luokittelemiseen käytetään Pohjoismaiseen ammattiluokitukseen (Nordisk Yrkesklassificering, NYK) perustuvaa luokitusta, jonka sisältö on pyritty muokkaamaan mahdollisimman hyvin Suomen oloja vastaavaksi. Työ- ja elinkeinoministeriön käyttämä ammattiluokitus poikkeaa jonkin verran Tilastokeskuksen vastaavasta. ",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
+      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
     },
     {
       "identifier": "apvm",
@@ -62,7 +62,7 @@
       "conceptdef": null,
       "measunit": null,
       "classification": null,
-      "variablegroups": "Palvelulinja, Sanssikortti"
+      "variablegroups": "Sanssikortti, Palvelulinja"
     },
     {
       "identifier": "hakijanaidinkieli",
@@ -134,7 +134,7 @@
       "conceptdef": "Rekisterissä kuntakoodeina käytetään Tilastoikeskuksen ylläpitämiä 3-numeroisia kuntakoodeja. Jos työnhakijan asuinpaikka on työnhaun alussa Ruotsissa, merkitään kuntakoodiksi 198, tai Norjassa, merkitään 197, tai muualla ulkomailla, merkitään 200. Katso Tilastokeskus alueluokitukset",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
+      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
     },
     {
       "identifier": "lpvm",
@@ -142,7 +142,7 @@
       "conceptdef": null,
       "measunit": null,
       "classification": null,
-      "variablegroups": "Sanssikortti, Palvelulinja"
+      "variablegroups": "Palvelulinja, Sanssikortti"
     },
     {
       "identifier": "oppisopimus",
@@ -158,7 +158,7 @@
       "conceptdef": "Poiminta tehty tämän mukaan",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
+      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
     },
     {
       "identifier": "segmenttikoodi",
@@ -198,7 +198,7 @@
       "conceptdef": "työnantajan toimiala eli ei työpaikan toimiala: toimialaluokitus. Katso Tilastokeskus henkilöluokitukset",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
+      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
     },
     {
       "identifier": "toimikoodi",
@@ -246,7 +246,7 @@
       "conceptdef": "01 = Työnvälitys  \n02 = Paikka täytetty  \n03 = Paikka peruutettu\n04 = TA ei hyväksy hakijaa  \n05 = HA ei hyväksy tarj.  \n06 = HA ei ottanut yht. TA:aan  \n07 = eKirje peruttu  \n08 = sopimusta ei syntynyt  \n09 = Muu/ei tietoa  \n10 = HA ei tavoittanut TA:aa\n11 = Muu syy  \n12 = Ei tietoa\n13 = Tarjous peruttu  \n51 = Valinta kesken\n52 = Valittu, alkamispvm ei tiedossa",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
+      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
     },
     {
       "identifier": "tyoaikakoodi",
@@ -262,7 +262,7 @@
       "conceptdef": "ko. työllisyyskoodin alkamispäivä",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
+      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
     },
     {
       "identifier": "tyok_lpvm",
@@ -270,7 +270,7 @@
       "conceptdef": "ko. työllisyyskoodin loppumispäivä",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
+      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
     },
     {
       "identifier": "tyollkoodi",
@@ -278,7 +278,7 @@
       "conceptdef": "Hakijan työllisyyskoodi sillä hetkellä kun työtarjous tehty: \n00 = työssä oleva, työllistetty\n01 = työssä oleva, yleisillä työmarkkinoilla\n02 = työtön\n03 = lomautettu\n04 = lyhennetyllä työviikolla  \n05 = työvoiman ulkopuolella oleva  \n06 = Koodi ei käytössä (ent. työttömyyseläke)  \n07 = työllistymistä edistävässä palvelussa\n08 = koulutuksessa\n09 = osa-aikatyössä oleva",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Palkkatukipaikat, Tyotarjoukset"
+      "variablegroups": "Tyotarjoukset, Palkkatukipaikat"
     },
     {
       "identifier": "tyonkestokoodi",
@@ -302,7 +302,7 @@
       "conceptdef": "Poiminta tehty tämän mukaan yhteydenottotavat-tiedostossa",
       "measunit": null,
       "classification": null,
-      "variablegroups": "Yhteydenottotavat, Sanssikortti"
+      "variablegroups": "Sanssikortti, Yhteydenottotavat"
     },
     {
       "identifier": "yhtottotapa",

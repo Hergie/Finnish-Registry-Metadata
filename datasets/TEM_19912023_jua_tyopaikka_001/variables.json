@@ -35,7 +35,7 @@
     {
       "identifier": "hlokd",
       "variablename": "Henkilökunnan kokoluokka",
-      "conceptdef": "1=0-4 henkilöä, 2=5-9 henkilöä, 3=10-19 henkilöä, 4=20-49 henkilöä, 5=50-99 henkilöä, 6=100-199 henkilöä, 7=200-499 henkilöä, 8=500-999 henkilöä, 9=Yli 1000 henkilöä",
+      "conceptdef": "1=0-4 henkilöä, 2=5-9 henkilöä, 3=10-19 henkilöä, 4=20-49 henkilöä, 5=50-99 henkilöä, 6=100-199 henkilöä 09/2024 asti, 10/2024 alkaen 100-249 henkilöä, 7=200-499 henkilöä 09/2024 asti, 10/2024 alkaen 250-499 henkilöä, 8=500-999 henkilöä, 9=Yli 1000 henkilöä, zz=tuntematon",
       "measunit": null,
       "classification": null,
       "variablegroups": "YPAIKKA"
@@ -59,7 +59,7 @@
     {
       "identifier": "keskd",
       "variablename": "Työn kesto",
-      "conceptdef": "1=1-11p,2=11p-1kk,3=1-3kk,4=3-6kk,5=6-12kk,6=>12",
+      "conceptdef": "1=1-11pv, 2=11pv-1kk, 3=1-3kk, 4=3-6kk, 5=6-12kk, 6=>12kk, zz=tuntematon",
       "measunit": null,
       "classification": null,
       "variablegroups": "YPAIKKA"
@@ -83,7 +83,7 @@
     {
       "identifier": "paikd",
       "variablename": "Työaika",
-      "conceptdef": "1=Kokopäivätyö, 2=Liukuva päivätyö, 3=2-vuorotyö, 4=3-vuorotyö, 5=4-5 -vuorotyö, 6=Yötyö, 7=Osapäivätyö, 8=Muu osa-aikatyö, 9=Iltatyö",
+      "conceptdef": "1=Kokopäivätyö, 2=Liukuva päivätyö, 3=2-vuorotyö, 4=3-vuorotyö, 5=4-5 -vuorotyö, 6=Yötyö, 7=Osapäivätyö, 8=Muu osa-aikatyö, 9=Iltatyö, 10=viikonlopputyö, (alkaen 4.6.2025) 11=vuorotyö",
       "measunit": null,
       "classification": null,
       "variablegroups": "YPAIKKA"
@@ -115,7 +115,7 @@
     {
       "identifier": "taskd",
       "variablename": "Sektori",
-      "conceptdef": "1=valtio,2=kunta,3=yks.ta, 4=yritys, 5=kotit., 6=kuntainl, 7=hyvinvointialue",
+      "conceptdef": "1=valtio,2=kunta,3=yksityinen työnantaja, yhteisö pl. yritys, 4=yritys, 5=yksityishenkilö, kotitalous, 6=kuntayhtymä, kuntainliitto, (alkaen 01/2023:) 7=hyvinvointialue",
       "measunit": null,
       "classification": null,
       "variablegroups": "YPAIKKA"
@@ -139,7 +139,7 @@
     {
       "identifier": "tptyyp",
       "variablename": "Työpaikan tyyppi",
-      "conceptdef": "1=palkka, 2=provisio, 3=yritys, 4=vuor.vapaa",
+      "conceptdef": "1=palkkatyö, 2=provisio, 3=yritys, 4=vuor.vapaa, zz=tuntematon",
       "measunit": null,
       "classification": null,
       "variablegroups": "YPAIKKA"

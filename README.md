@@ -1,6 +1,6 @@
 # Finnish Registry Metadata
 
-Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-12-07.
+Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-12-14.
 
 A scheduled GitHub Actions job checks Taika every Monday and commits only when something actually changed, so an older date here means upstream has been stable, not that the mirror has been abandoned. The [workflow runs](https://github.com/Hergie/Finnish-Registry-Metadata/actions/workflows/refresh-catalogue.yml) are the record of when checks happened.
 
@@ -234,7 +234,7 @@ Do not hand-edit `raw/` or `datasets/` — both trees are regenerated.
 | `FOLK_20192025_jua_VAKA_001.xml` | FOLK_VAKA Varhaiskasvatus | 2019-01-01 - 2024-12-31 | 20 | — | [→](./datasets/FOLK_20192025_jua_VAKA_001/README.md) |
 | `INFRA_19872022_jua_sijainti_001.xml` | INFRA_SIJAINTI Sijaintitiedot | 1987-12-31 - 2025-12-31 | 8 | — | [→](./datasets/INFRA_19872022_jua_sijainti_001/README.md) |
 | `INFRA_19872025_jua_sijaintitarkka_001.xml` | INFRA_SIJAINTI_TARKKA Sijaintitiedot tarkka | 1987-12-31 - 2025-12-31 | 9 | — | [→](./datasets/INFRA_19872025_jua_sijaintitarkka_001/README.md) |
-| `KEHA_2022_jua_URA_002.xml` | KEHA_URA-aineisto | 2000-01-01 - 2024-12-31 | 39 | 15,293,186 | [→](./datasets/KEHA_2022_jua_URA_002/README.md) |
+| `KEHA_2022_jua_URA_002.xml` | KEHA_URA-aineisto | 2000-01-01 - 2024-12-31 | 39 | — | [→](./datasets/KEHA_2022_jua_URA_002/README.md) |
 | `KELA_20172018_jua_perustulojaksot_001.xml` | KELA_perustulorekisteri, Perustulojaksot | 2017-01-01 - 2018-12-31 | 8 | — | [→](./datasets/KELA_20172018_jua_perustulojaksot_001/README.md) |
 | `KELA_20172018_jua_perustulokokeilunkohdejoukko_001.xml` | KELA_perustulorekisteri, Perustulokokeilun kohdejoukko | 2017-01-01 - 2018-12-31 | 4 | — | [→](./datasets/KELA_20172018_jua_perustulokokeilunkohdejoukko_001/README.md) |
 | `KELA_20172018_jua_perustulomaksut_001.xml` | KELA_perustulorekisteri, Perustulomaksut | 2017-01-01 - 2018-12-31 | 5 | — | [→](./datasets/KELA_20172018_jua_perustulomaksut_001/README.md) |
@@ -292,10 +292,10 @@ Do not hand-edit `raw/` or `datasets/` — both trees are regenerated.
 | `TAX_INCOMES_jua_transactioncode_002.xml` | TAX_INCOMES Tulorekisterin palkkatiedot (Transaction code) | 2019-01-01 - | 142 | — | [→](./datasets/TAX_INCOMES_jua_transactioncode_002/README.md) |
 | `TAX_INCOMES_jua_transactioninfo_002.xml` | TAX_INCOMES Tulorekisterin palkkatiedot (Transaction info) | 2019-01-01 - | 32 | — | [→](./datasets/TAX_INCOMES_jua_transactioninfo_002/README.md) |
 | `TAX_SUMINCOMES_jua_summatut_palkkatiedot.xml` | TAX_SUMINCOMES Tulorekisterin summatut palkkatiedot | 2019-01-01 - | 53 | — | [→](./datasets/TAX_SUMINCOMES_jua_summatut_palkkatiedot/README.md) |
-| `TEM_19912023_jua_tyokunto_001.xml` | KEHA_Työkunto: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 12 | 344,466 | [→](./datasets/TEM_19912023_jua_tyokunto_001/README.md) |
-| `TEM_19912023_jua_tyonhakija_001.xml` | KEHA_Työnhakija: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 23 | 5,111,297 | [→](./datasets/TEM_19912023_jua_tyonhakija_001/README.md) |
-| `TEM_19912023_jua_tyonhaku_001.xml` | KEHA_Työnhaku: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 96 | 7,757,662 | [→](./datasets/TEM_19912023_jua_tyonhaku_001/README.md) |
-| `TEM_19912023_jua_tyopaikka_001.xml` | KEHA_Työpaikka: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 25 | 4,285,687 | [→](./datasets/TEM_19912023_jua_tyopaikka_001/README.md) |
+| `TEM_19912023_jua_tyokunto_001.xml` | KEHA_Työkunto: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 12 | — | [→](./datasets/TEM_19912023_jua_tyokunto_001/README.md) |
+| `TEM_19912023_jua_tyonhakija_001.xml` | KEHA_Työnhakija: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 23 | — | [→](./datasets/TEM_19912023_jua_tyonhakija_001/README.md) |
+| `TEM_19912023_jua_tyonhaku_001.xml` | KEHA_Työnhaku: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 102 | — | [→](./datasets/TEM_19912023_jua_tyonhaku_001/README.md) |
+| `TEM_19912023_jua_tyopaikka_001.xml` | KEHA_Työpaikka: KEHA-keskuksen työnvälitystilaston aineisto | 1991-01-01 - 2025-12-31 | 25 | — | [→](./datasets/TEM_19912023_jua_tyopaikka_001/README.md) |
 | `TON_19892024_jua_onnettomuudet_001.xml` | TONN_ONN Tieliikenneonnettomuudet - onnettomuusmoduuli | 1989-01-01 - 2024-12-31 | 51 | — | [→](./datasets/TON_19892024_jua_onnettomuudet_001/README.md) |
 | `TON_19892024_jua_onnettomuudetosalliset_001.xml` | TONN_ONN_OSALL Tieliikenneonnettomuudet - onnettomuudet ja osalliset -moduuli | 1989-01-01 - 2024-12-31 | 72 | — | [→](./datasets/TON_19892024_jua_onnettomuudetosalliset_001/README.md) |
 | `TRAFI_20132025_jua_ajoneuvo_001.xml` | TRAFI_AJONEUVO Moottoriajoneuvokannan ajoneuvotiedot | 2013-01-01 - 2026-03-31 | 128 | — | [→](./datasets/TRAFI_20132025_jua_ajoneuvo_001/README.md) |

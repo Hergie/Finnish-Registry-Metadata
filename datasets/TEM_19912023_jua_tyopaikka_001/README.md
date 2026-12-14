@@ -6,26 +6,52 @@
 - **Published:** 2025-04-15
 - **Organisation:** Työ- ja elinkeinoministeriö
 - **Variable count:** 25
-- **Observation count:** 4,285,687
-- **Population:** TE-toimistoihin ilmoitetut avoimet työpaikat 1991-2024
+- **Observation count:** —
+- **Population:** KEHA:lle ilmoitetut avoimet työpaikat
 
 ## Description
 
-Työllisyys, kehittämis- ja hallintokeskus (KEHA-keskus) on ylläpitänyt työhallinnon asiakaspalvelun tietojärjestelmää URAa. Ennen KEHA-keskusta tietojärjestelmää on ylläpitänyt Työ- ja elinkeinoministeriö yhdessä työ- ja elinkeinotoimistojen kanssa. Tutkijapalveluissa on käytössä kaksi KEHA:n aineistokokonaisuutta: 
+Työllisyys, kehittämis- ja hallintokeskus (KEHA-keskus) ylläpitää työnvälitystilastoa, joka sisältää tietoja  työvoimaviranomaisten asiakkaista, työnhakijoista, avoimista työpaikoista sekä työllistymistä edistävistä palveluista. Työnvälitystilasto perustui vuoteen 2025 saakka pääosin työ- ja elinkeinohallinnon URA-asiakastietojärjestelmän tietoihin. URA-järjestelmän käytön päätyttyä toukokuussa 2025 työnvälitystilaston tiedot muodostetaan asiakastietojärjestelmä Työmarkkinatorin sekä muiden työvoimapalvelujen operatiivisten 
+tietojärjestelmien tiedoista. Ennen KEHA-keskusta tietojärjestelmää on ylläpitänyt Työ- ja elinkeinoministeriö yhdessä työ- ja elinkeinotoimistojen kanssa.
 
+<b>Valmisaineiston tarkentava nimi</b>
+Keha-keskuksen  työnvälitystilaston työpaikka-aineistot, sisältäen työpaikkailmoitusten perustietoja sekä tietoa työpaikkojen avoinnaolon kestoista (KEHA_TYOPAIKKA)
+
+<b>Aineiston koostaminen, tietolähteet ja perusjoukko</b>
+Tutkijapalveluissa on käytössä kaksi KEHA-keskuksen aineistokokonaisuutta:
 1) Työnvälitystilaston aineistoja (osa-aineistot Työnhaku, Työnhakija, Työkunto, Työpaikka) 
-2) muita URA-tietojärjestelmän aineistoja. (osa-aineistot Työtarjoukset avoimiin työpaikkoihin, Työtarjoukset palkkatukipaikkoihin, Suunnitelmat, Yhteydenottotavat, Palvelulinja, Sanssikortti, Maahanmuuttajien kielitaito, Kaikkien kielitaito) 
+2) muita entisen URA-tietojärjestelmän aineistoja (osa-aineistot Työtarjoukset avoimiin työpaikkoihin, Työtarjoukset palkkatukipaikkoihin, Suunnitelmat, Yhteydenottotavat, Palvelulinja, Sanssikortti, Maahanmuuttajien kielitaito, Kaikkien kielitaito) 
 
 Työpaikka-aineisto sisältää työpaikkailmoitusten perustietoja sekä tietoa työpaikkojen avoinnaolon kestoista seuraavissa  työnvälitystilaston tauluissa:
-
 YPAIKKA: Työpaikkailmoituksen perustiedot
 YPKEST: Työpaikkojen avoinnaolon kestot
 
-URA-tietojärjestelmä koostuu kolmesta rekisteristä: henkilöasiakasrekisteristä, työnantajarekisteristä sekä työvoimakoulutuksen järjestäjärekisteristä. URA-järjestelmän käyttöön siirryttiin työvoimatoimistoissa vuonna 1998. Tätä ennen vuodesta 1990 lähtien käytössä oli TYÖTIE-tietojärjestelmä.
+Työnvälitystilaston tiedot muodostuvat operatiivisiin asiakastietojärjestelmiin tallennetuista tiedoista. Tilastoitavat tiedot siirretään kuukausittain lähdejärjestelmistä työnvälitystilaston yksilötietokantaan. Vuodesta 2025 alkaen tiedot perustuvat Työmarkkinatorin sekä muiden työvoimapalvelujen operatiivisten tietojärjestelmien tietoihin. Käytännössä palveluista esimerkiksi palkkatukea ja starttirahaa koskevat tiedot poimitaan yleisestä avustusjärjestelmästä (YA-järjestelmästä). 
+
+Työmarkkinatori syntyi vaiheittain osana työ- ja elinkeinopalvelujen digitalisaatiohanketta (TE-Digi) vuosina 2017-2025. Työmarkkinatorin ensimmäinen tuotantoversio korvasi te-palvelut.fi-verkkopalvelun vuonna 2022. Siirtymävaiheessa kahta asiakastietojärjestelmää, URA-järjestelmää ja Työmarkkinatoria, käytettiin rinnakkain.
+
+URA-järjestelmä oli työvoimaviranomaisten käytössä vuosina 1998–2025. Tätä ennen työvoimahallinnossa käytettiin TYÖTIE-tietojärjestelmää vuodesta 1990 alkaen. URA- tietojärjestelmä koostui kolmesta rekisteristä: henkilöasiakasrekisteristä, työnantajarekisteristä sekä työvoimakoulutuksen järjestäjärekisteristä. 
+
+<b>Huomioitavaa aineistosta ja sen käytöstä</b>
+Vuosien kuluessa työnvälitystilaston tietosisältö on laajentunut. Muutokset on pääsääntöisesti toteutettu lisäämällä uusia koodeja ja luokituksia siten, että yksittäisten koodien merkitykset ovat säilyneet mahdollisimman yhtenäisinä eri ajanjaksoilla. Luokitusten muuttuessa aineistoihin on lisäksi tehty konversioita, jotta vanhat ja uudet tiedot olisivat mahdollisimman vertailukelpoisia. Käytöstä poistuneet koodit säilytetään tavallisesti aineistossa, mikä mahdollistaa myös historiallisten tietojen sekä mahdollisten virheellisten tallennusten tunnistamisen.
+
+URA-järjestelmän korvautuminen Työmarkkinatorilla vuoden 2025 aikana on tuonut jonkin verran muutoksia aineiston tietosisältöihin. Lähteenä olevien asiakastietojärjestelmien tiedot perustuvat pääasiassa asiakkaiden itsensä antamiin tietoihin ja työvoimaviranomaisille toimittamien asiakirjojen tietoihin.
 
 Vuoteen 2022 asti tietoja päivitettäessä edeltävien vuosien tiedot on yhdistetty uusimpaan aineistoon. Samalla aineistosta on poistettu duplikaatit, jotka ovat syntyneet kun aineistossa jo olleelle keskeneräiselle jaksolle on saatu uutena havaintona tieto päättymisajankohdasta. Vuodesta 2023 alkaen aineisto käsittää vain KEHA:n tilastovuodelta toimittaman aineiston. Aineistoa yhdistettäessä on siis huomattava, että vuoden lopussa kesken olleet jaksot ovat mukana aineistossa merkinnällä 11.11.2222, sekä mahdollisesti myöhemmin todellisella päättymispäivätiedolla. Todellisten jaksojen lukumäärä on täten havaintojen määrää pienempi.
 
-Aineistojen käsittely tapahtuu FIONA etäkäyttöjärjestelmässä. Tiedot päivittyvät Tilastokeskukseen tallennettuun tutkimusaineistoon kerran vuodessa.
+<b>Aineiston päivitysaikataulu</b>
+Tutustu valmisaineistojen <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/tutkimusaineistot/valmisaineistot/valmisaineistojen-paivitysaikataulu">päivitysaikatauluun</a>.
+
+<b>Aineiston käyttö ja tilaaminen</b>
+Aineisto on tarkoitettu käytettäväksi FIONA-etäpalvelun kautta, ja se on linkitettävissä muihin henkilövalmisaineistoihin suojatun henkilötunnisteen avulla.
+
+Valmisaineiston voi tilata tutkimuksen kohdejoukolle ja tarvittavalta ajanjaksolta. Kokonaisaineiston (kaikki muuttujat koko populaatiosta ja kaikilta saatavilla olevilta vuosilta) käyttöoikeus myönnetään vain, jos tutkimuksellinen tarve sitä erityisesti edellyttää. Lisäksi aineistosta voi tilata räätälöidyn version, joka sisältää vain osan muuttujista.
+
+<b>Tarkempaa tietoa muuttujista</b>
+Kunkin muuttujan kohdalla näkyy alkuperäisen työnvälitystilaston aineiston nimi muuttujakuvauksen kentässä "Muuttujaryhmät".
+
+<b>Lisätietoja</b>
+Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 
 ## Variables (25)
 
@@ -82,7 +108,7 @@ Ammattiluokitus: https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
 
 **Group:** YPAIKKA
 
-1=0-4 henkilöä, 2=5-9 henkilöä, 3=10-19 henkilöä, 4=20-49 henkilöä, 5=50-99 henkilöä, 6=100-199 henkilöä, 7=200-499 henkilöä, 8=500-999 henkilöä, 9=Yli 1000 henkilöä
+1=0-4 henkilöä, 2=5-9 henkilöä, 3=10-19 henkilöä, 4=20-49 henkilöä, 5=50-99 henkilöä, 6=100-199 henkilöä 09/2024 asti, 10/2024 alkaen 100-249 henkilöä, 7=200-499 henkilöä 09/2024 asti, 10/2024 alkaen 250-499 henkilöä, 8=500-999 henkilöä, 9=Yli 1000 henkilöä, zz=tuntematon
 
 #### `illkm` — Työpaikkojen alkuperäinen lukumäärä
 
@@ -96,7 +122,7 @@ Ammattiluokitus: https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
 
 **Group:** YPAIKKA
 
-1=1-11p,2=11p-1kk,3=1-3kk,4=3-6kk,5=6-12kk,6=>12
+1=1-11pv, 2=11pv-1kk, 3=1-3kk, 4=3-6kk, 5=6-12kk, 6=>12kk, zz=tuntematon
 
 #### `kouk1` — Vaadittava koulutus
 
@@ -112,7 +138,7 @@ Rekisterissä kuntakoodeina käytetään Väestörekisterikeskuksen ylläpitämi
 
 **Group:** YPAIKKA
 
-1=Kokopäivätyö, 2=Liukuva päivätyö, 3=2-vuorotyö, 4=3-vuorotyö, 5=4-5 -vuorotyö, 6=Yötyö, 7=Osapäivätyö, 8=Muu osa-aikatyö, 9=Iltatyö
+1=Kokopäivätyö, 2=Liukuva päivätyö, 3=2-vuorotyö, 4=3-vuorotyö, 5=4-5 -vuorotyö, 6=Yötyö, 7=Osapäivätyö, 8=Muu osa-aikatyö, 9=Iltatyö, 10=viikonlopputyö, (alkaen 4.6.2025) 11=vuorotyö
 
 #### `rajpv` — Viimeinen hakemuspäivä
 
@@ -130,7 +156,7 @@ Rekisterissä kuntakoodeina käytetään Väestörekisterikeskuksen ylläpitämi
 
 **Group:** YPAIKKA
 
-1=valtio,2=kunta,3=yks.ta, 4=yritys, 5=kotit., 6=kuntainl, 7=hyvinvointialue
+1=valtio,2=kunta,3=yksityinen työnantaja, yhteisö pl. yritys, 4=yritys, 5=yksityishenkilö, kotitalous, 6=kuntayhtymä, kuntainliitto, (alkaen 01/2023:) 7=hyvinvointialue
 
 #### `tkokd` — Vaadittava työkokemus
 
@@ -148,7 +174,7 @@ Työnantajan tuotantotoiminnan luokittelemiseen käytetään Tilastokeskuksen la
 
 **Group:** YPAIKKA
 
-1=palkka, 2=provisio, 3=yritys, 4=vuor.vapaa
+1=palkkatyö, 2=provisio, 3=yritys, 4=vuor.vapaa, zz=tuntematon
 
 #### `vppvmp` — Viimeinen päivityspäivä
 

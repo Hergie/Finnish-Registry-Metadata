@@ -26,32 +26,33 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 | `yritysID_s` | Suojattu yritys-ID, yrityksen tunnus | — | — | — |
 | `konserniID_s` | Suojattu konsernitunnus | — | — | — |
 | `virastotunnus_s` | Suojattu valtion virastotunnus | — | — | — |
+| `hid_e_toissijtunnus` | Oikeudellisen yksikön toissijainen tunnus | — | — | tunnus, re |
 | `AlPvm` | Oikeudellisen yksikön aloituspvm | — | — | RE |
 | `LopPvm` | Oikeudellisen yksikön hallinnollinen lopetuspvm | — | — | RE |
 | `toimAlPvm` | Oikeudellisen yksikön taloudellisen toiminnan aloituspvm | — | — | RE |
 | `toimLopPvm` | Oikeudellisen yksikön taloudellisen toiminnan lopetuspvm | — | — | RE |
-| `VerohOikMuoto` | Oikeudellinen muoto (Verohallinto) | — | verohoikmuot_2_2012_01_01 | luokitus, RE |
+| `VerohOikMuoto` | Oikeudellinen muoto (Verohallinto) | — | verohoikmuot_2_2012_01_01 | RE, luokitus |
 | `VerohOikAlPvm` | Verohallinnon oikeudellisen muodon alkupvm | — | — | RE |
-| `Eurooppayhtio` | Tieto siitä, onko oikeudellinen yksikkö eurooppayhtiö | — | vast_vaihtoehdo_69_2012_01_01 | RE, luokitus |
-| `Kuntayhtyma` | Tieto siitä, onko oikeudellinen yksikkö kuntayhtymä. | — | vast_vaihtoehdo_69_2012_01_01 | johdettu, luokitus, RE |
-| `Ohi` | Julkisyhteisöjen ohitustieto | — | vast_vaihtoehdo_69_2012_01_01 | RE, luokitus, johdettu |
-| `JulkisyhtTyyppi` | Julkisyhteisötyyppi oikeudellisella yksiköllä | — | jlkyhttyyp_2_2012_01_01 | RE, luokitus |
-| `Kieli` | Oikeudellisen yksikön asiointikieli YTY:ssä, verohallinnon mukaan. | — | kieli_22_2012_01_01 | luokitus, RE |
-| `UlkomVuokratyonantaja` | Koodi ulkomaalaisten vuokratyönantajana toimimisesta | — | vast_vaihtoehdo_69_2012_01_01 | RE, luokitus |
-| `Kansalaisuus` | Kansalaisuuden maatunnus | — | valtio_2_2012_01_01 | luokitus, RE |
-| `YleishYhteiso` | Koodi yleishyödyllisestä yhteisöstä, verotuksessa | — | vast_vaihtoehdo_69_2012_01_01 | RE, luokitus |
+| `Eurooppayhtio` | Tieto siitä, onko oikeudellinen yksikkö eurooppayhtiö | — | vast_vaihtoehdo_69_2012_01_01 | luokitus, RE |
+| `Kuntayhtyma` | Tieto siitä, onko oikeudellinen yksikkö kuntayhtymä. | — | vast_vaihtoehdo_69_2012_01_01 | RE, luokitus, johdettu |
+| `Ohi` | Julkisyhteisöjen ohitustieto | — | vast_vaihtoehdo_69_2012_01_01 | johdettu, luokitus, RE |
+| `JulkisyhtTyyppi` | Julkisyhteisötyyppi oikeudellisella yksiköllä | — | jlkyhttyyp_2_2012_01_01 | luokitus, RE |
+| `Kieli` | Oikeudellisen yksikön asiointikieli YTY:ssä, verohallinnon mukaan. | — | kieli_22_2012_01_01 | RE, luokitus |
+| `UlkomVuokratyonantaja` | Koodi ulkomaalaisten vuokratyönantajana toimimisesta | — | vast_vaihtoehdo_69_2012_01_01 | luokitus, RE |
+| `Kansalaisuus` | Kansalaisuuden maatunnus | — | valtio_2_2012_01_01 | RE, luokitus |
+| `YleishYhteiso` | Koodi yleishyödyllisestä yhteisöstä, verotuksessa | — | vast_vaihtoehdo_69_2012_01_01 | luokitus, RE |
 | `YleishAlPvm` | Yleishyödyllisenä yhteisönä aloituspvm | — | — | RE |
 | `TotaalToimAlPvm` | Oikeudellisen yksikön totaalisen toiminnan alkupvm verohallinnossa | — | — | RE |
 | `LisPvm` | Oikeudellisen yksikön lisäyspvm yritysrekisteriin / YTY-tuotantokantaan | — | — | RE |
-| `tilaPerus` | Perustietojen tila oikeudellisella yksiköllä | — | perustiettila_2_2012_01_01 | RE, johdettu, aputiedot_tekniset |
-| `oikMuoto` | Oikeudellisen yksikön oikeudellinen (juridinen) muoto yritysrekisterissä | — | oikeudell_muoto_1_1984_01_01 | luokitus, RE |
-| `omtyyppi` | Omistajatyyppi oikeudellisella yksiköllä | — | omistajatyyppi_1_1995_01_01 | RE, luokitus |
-| `sektoriluokka` | Oikeudellisen yksikön sektoriluokka | — | sektoriluokitus_11_2013_01_01 | luokitus, RE |
+| `tilaPerus` | Perustietojen tila oikeudellisella yksiköllä | — | perustiettila_2_2012_01_01 | aputiedot_tekniset, johdettu, RE |
+| `oikMuoto` | Oikeudellisen yksikön oikeudellinen (juridinen) muoto yritysrekisterissä | — | oikeudell_muoto_1_1984_01_01 | RE, luokitus |
+| `omtyyppi` | Omistajatyyppi oikeudellisella yksiköllä | — | omistajatyyppi_1_1995_01_01 | luokitus, RE |
+| `sektoriluokka` | Oikeudellisen yksikön sektoriluokka | — | sektoriluokitus_11_2013_01_01 | RE, luokitus |
 | `sektoriAlPvm` | Sektoriluokan muutos-/alkupäivämäärä | — | — | RE |
-| `toiminnallisuudenTila` | Oikeudellisen yksikön toiminnallisuuden tila | — | toimtila_2_2012_01_01 | luokitus, RE |
-| `tol2008` | Toimiala (TOL2008) | — | toimiala_1_2008_01_01 | luokitus, RE |
-| `verohTol2008` | Verohallinnon antama toimialakoodi (TOL2008) oikeudelliselle yksikölle | — | toimiala_1_2008_01_01 | luokitus, RE |
-| `kotikunta` | Oikeudellisen yksikön virallisen asuin-/kotikunnan kuntakoodi | — | — | RE, luokitus |
+| `toiminnallisuudenTila` | Oikeudellisen yksikön toiminnallisuuden tila | — | toimtila_2_2012_01_01 | RE, luokitus |
+| `tol2008` | Toimiala (TOL2008) | — | toimiala_1_2008_01_01 | RE, luokitus |
+| `verohTol2008` | Verohallinnon antama toimialakoodi (TOL2008) oikeudelliselle yksikölle | — | toimiala_1_2008_01_01 | RE, luokitus |
+| `kotikunta` | Oikeudellisen yksikön virallisen asuin-/kotikunnan kuntakoodi | — | — | luokitus, RE |
 | `ALVVelvLiiketoimAlPvm` | ALV-velvollisen liiketoiminnan alkupvm | — | — | RE |
 | `ALVVelvLiiketoimLopPvm` | ALV-velvollisen liiketoiminnan loppupvm | — | — | RE |
 | `ALVVelvAlkutuotAlPvm` | ALV-velvollinen alkutuottajuudesta ja/tai taide-esineen tekijänä aloituspäivä | — | — | RE |
@@ -62,24 +63,24 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 | `ALVVelvPorotalLopPvm` | ALV-velvollinen porotaloudesta lopetuspäivä | — | — | RE |
 | `ALVVelvUlkomAlPvm` | ALV-velvollisen ulkomaisen toiminnan aloituspäivä | — | — | RE |
 | `ALVVelvUlkomLopPvm` | ALV-velvollisen ulkomaisen toiminnan lopetuspäivä | — | — | RE |
-| `MuokALVVelv` | Muokattu liiketoiminnasta ALV-velvollisuus | — | vast_vaihtoehdo_70_2012_01_01 | luokitus, RE |
-| `MuokTyonant` | Muokattu työnantajuus (TA-rooli) | — | vast_vaihtoehdo_70_2012_01_01 | RE, luokitus |
-| `MuokEnnakonperYks` | Muokattu ennakkoperintärekisteriin kuuluminen (EPR-rooli) | — | vast_vaihtoehdo_70_2012_01_01 | luokitus, RE |
-| `MuokAlkutuott` | Muokattu alkutuottajuudesta / taide-esineen tekijänä ALV-velvollisuus | — | vast_vaihtoehdo_70_2012_01_01 | RE, luokitus |
-| `oikMuotoLahde` | Oikeudellisen (juridisen) muodon saantilähde | — | — | luokitus, RE |
-| `omtyyppiLahde` | Omistajatyypin saantilähde | — | — | RE, luokitus |
-| `sektoriluokkaLahde` | Sektoriluokan saantilähde | — | — | RE, luokitus |
-| `ToiminnallisuudenTilaLahde` | Toiminnallisuuden tilan saantilähde | — | — | luokitus, RE |
-| `tol2008Lahde` | Toimialatiedon (TOL 2008) saantilähde | — | — | RE, luokitus |
-| `verohTol2008Lahde` | Verohallinnon (oman) toimialatiedon (TOL 2008) saantilähde | — | — | luokitus, RE |
-| `kotikuntaLahde` | Kotikuntatiedon saantilähde | — | — | RE, luokitus |
-| `paaOikYks` | Pää-(asiallinen) oikeudellinen yksikkö ao. yrityksessä (yritysyksikössä) | — | vast_vaihtoehdo_69_2012_01_01 | RE, luokitus |
-| `MuokPorotVelv` | Muokattu ALV-velvollisuus porotaloudesta | — | vast_vaihtoehdo_70_2012_01_01 | luokitus, RE |
-| `muokKiintVuokrVelv` | Muokattu ALV-velvollisuus kiinteistöjen vuokrauksesta | — | vast_vaihtoehdo_70_2012_01_01 | RE, luokitus |
-| `MuokUlkomVelv` | Muokattu ALV-velvollisuus ulkomaisesta toiminnasta | — | vast_vaihtoehdo_70_2012_01_01 | luokitus, RE |
+| `MuokALVVelv` | Muokattu liiketoiminnasta ALV-velvollisuus | — | vast_vaihtoehdo_70_2012_01_01 | RE, luokitus |
+| `MuokTyonant` | Muokattu työnantajuus (TA-rooli) | — | vast_vaihtoehdo_70_2012_01_01 | luokitus, RE |
+| `MuokEnnakonperYks` | Muokattu ennakkoperintärekisteriin kuuluminen (EPR-rooli) | — | vast_vaihtoehdo_70_2012_01_01 | RE, luokitus |
+| `MuokAlkutuott` | Muokattu alkutuottajuudesta / taide-esineen tekijänä ALV-velvollisuus | — | vast_vaihtoehdo_70_2012_01_01 | luokitus, RE |
+| `oikMuotoLahde` | Oikeudellisen (juridisen) muodon saantilähde | — | — | RE, luokitus |
+| `omtyyppiLahde` | Omistajatyypin saantilähde | — | — | luokitus, RE |
+| `sektoriluokkaLahde` | Sektoriluokan saantilähde | — | — | luokitus, RE |
+| `ToiminnallisuudenTilaLahde` | Toiminnallisuuden tilan saantilähde | — | — | RE, luokitus |
+| `tol2008Lahde` | Toimialatiedon (TOL 2008) saantilähde | — | — | luokitus, RE |
+| `verohTol2008Lahde` | Verohallinnon (oman) toimialatiedon (TOL 2008) saantilähde | — | — | RE, luokitus |
+| `kotikuntaLahde` | Kotikuntatiedon saantilähde | — | — | luokitus, RE |
+| `paaOikYks` | Pää-(asiallinen) oikeudellinen yksikkö ao. yrityksessä (yritysyksikössä) | — | vast_vaihtoehdo_69_2012_01_01 | luokitus, RE |
+| `MuokPorotVelv` | Muokattu ALV-velvollisuus porotaloudesta | — | vast_vaihtoehdo_70_2012_01_01 | RE, luokitus |
+| `muokKiintVuokrVelv` | Muokattu ALV-velvollisuus kiinteistöjen vuokrauksesta | — | vast_vaihtoehdo_70_2012_01_01 | luokitus, RE |
+| `MuokUlkomVelv` | Muokattu ALV-velvollisuus ulkomaisesta toiminnasta | — | vast_vaihtoehdo_70_2012_01_01 | RE, luokitus |
 | `TyonantajaRekAlPvm` | Työnantajarekisteröinnin alkupvm | — | — | RE |
 | `TyoLopPvm` | Työnantajarekisteröinnin loppupvm | — | — | RE |
-| `ToimLopMuoto` | Oikeudellisen yksikön toiminnan lopetusmuoto | — | yrlopmuot_2_2012_01_01 | re, luokitus |
+| `ToimLopMuoto` | Oikeudellisen yksikön toiminnan lopetusmuoto | — | yrlopmuot_2_2012_01_01 | luokitus, re |
 | `ALVVelvOmaAlPvm` | Ostajana tai omasta käytöstä ALV-velvollinen -kauden alkupvm | — | — | re |
 | `ALVVelvOmaLopPvm` | Ostajana tai omasta käytöstä ALV-velvollinen -kauden loppupvm | — | — | re |
 | `KuntaAlPvm` | Oikeudellisen yksikön kotikunnan alku-/muutospvm | — | — | RE |
@@ -91,7 +92,6 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 | `julkisyhtTyyppiAlPvm` | Oikeudellisen yksikön julkisyhteisötyyppi -koodin alku-/muutospvm | — | — | RE |
 | `ALVVelvEsiintymispalkkioAlPvm` | ALV-velvollinen esiintymispalkkioista, aloituspäivä | — | — | — |
 | `ALVVelvEsiintymispalkkioLopPvm` | ALV-velvollinen esiintymispalkkioista, lopetuspäivä | — | — | — |
-| `shnro_toissijtunnus` | Oikeudellisen yksikön toissijainen tunnus | — | — | tunnus, re |
 
 ### Variable definitions
 
@@ -120,6 +120,13 @@ Konsernitunnus, 1-alkuinen 7-mittainen konsernin yksilöintitunnus, joka on muot
 #### `virastotunnus_s` — Suojattu valtion virastotunnus
 
 Valtion virastotunnus. Annetaan Valtiokonttorissa. 7-mittainen, muotoa nnnnnnt, missa nnnnnn on juokseva numero ja t tarkistemerkki. Oikeudellisella yksiköllä on virastotunnus vain silloin, jos oikeudellisen yksikön alla on *** yksi *** virasto. (Oikeudellisen yksikön alla voi olla jopa lähes 100 virastoa.)
+
+#### `hid_e_toissijtunnus` — Oikeudellisen yksikön toissijainen tunnus
+
+**Group:** tunnus, re
+
+Oikeudellisen yksikön toissijainen tunnus: 
+Henkilötunnuspohjaiset oikeudellisen yksikön (luonnollisten henkilöiden) tunnukset on viety toissijaisiksi tunnuksiksi. Näitä voidaan joskus hyödyntää toisten aineistojen linkittämisessä erityisesti yrittäjiin liittyen. Tunnus on muutettu Tilastokeskuksen suojatuksi henkilön yksilöiväksi tunnisteeksi.
 
 #### `AlPvm` — Oikeudellisen yksikön aloituspvm
 
@@ -181,7 +188,7 @@ Hallinnollisen lopetuksen käyttö (LopPvm) on yleistymässä tilastoissa, koska
 
 #### `VerohOikMuoto` — Oikeudellinen muoto (Verohallinto)
 
-**Classification:** verohoikmuot_2_2012_01_01 · **Group:** luokitus, RE
+**Classification:** verohoikmuot_2_2012_01_01 · **Group:** RE, luokitus
 
 Oikeudellisen yksikön oikeudellinen muoto eli yksikön oikeudellisen aseman verotuksessa ilmaiseva koodi. 
 
@@ -253,14 +260,14 @@ Verohallinnon oikeudellisen muodon alkupvm
 
 #### `Eurooppayhtio` — Tieto siitä, onko oikeudellinen yksikkö eurooppayhtiö
 
-**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** RE, luokitus
+**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** luokitus, RE
 
 Tieto siitä, onko oikeudellinen yksikkö eurooppayhtiö. 
 Mahdolliset arvot ovat: 0 = ei, 1 = kyllä
 
 #### `Kuntayhtyma` — Tieto siitä, onko oikeudellinen yksikkö kuntayhtymä.
 
-**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** johdettu, luokitus, RE
+**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** RE, luokitus, johdettu
 
 Tieto siitä, onko oikeudellinen yksikkö kuntayhtymä. Mahdolliset arvot: 0 = Ei, 1 = Kyllä
  
@@ -275,7 +282,7 @@ päivitetään Kuntayhtyma = 1, muutoin Kuntayhtyma = 0.
 
 #### `Ohi` — Julkisyhteisöjen ohitustieto
 
-**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** RE, luokitus, johdettu
+**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** johdettu, luokitus, RE
 
 Julkisyhteisöjen ohitustieto. Saa arvon 1, mikäli johdettu omistajatyyppi on kunta, valtio tai Ahvenanmaan maakunta. Julkisyhteisöt tunnistaa myös seuraavia tapoja noudattaen (nämä kaikki koskevat oikeudellista yksikköä, yritystä ja toimipaikkaa):
  
@@ -284,7 +291,7 @@ Julkisyhteisöjen ohitustieto. Saa arvon 1, mikäli johdettu omistajatyyppi on k
 
 #### `JulkisyhtTyyppi` — Julkisyhteisötyyppi oikeudellisella yksiköllä
 
-**Classification:** jlkyhttyyp_2_2012_01_01 · **Group:** RE, luokitus
+**Classification:** jlkyhttyyp_2_2012_01_01 · **Group:** luokitus, RE
 
 Julkisyhteisötyyppi oikeudellisella yksiköllä. Julkisyhteisötyypit ovat:
 
@@ -307,13 +314,13 @@ Tieto lisätty 25.1.2016.
 
 #### `Kieli` — Oikeudellisen yksikön asiointikieli YTY:ssä, verohallinnon mukaan.
 
-**Classification:** kieli_22_2012_01_01 · **Group:** luokitus, RE
+**Classification:** kieli_22_2012_01_01 · **Group:** RE, luokitus
 
 Oikeudellisen yksikön asiointikieli YTY:ssä, verohallinnon mukaan. 0=Suomi, 1=Ruotsi.
 
 #### `UlkomVuokratyonantaja` — Koodi ulkomaalaisten vuokratyönantajana toimimisesta
 
-**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** RE, luokitus
+**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** luokitus, RE
 
 Koodi ulkomaalaisten vuokratyönantajana toimimisesta. Sallitut arvot:
 1 = kyllä,
@@ -321,13 +328,13 @@ Koodi ulkomaalaisten vuokratyönantajana toimimisesta. Sallitut arvot:
 
 #### `Kansalaisuus` — Kansalaisuuden maatunnus
 
-**Classification:** valtio_2_2012_01_01 · **Group:** luokitus, RE
+**Classification:** valtio_2_2012_01_01 · **Group:** RE, luokitus
 
 Kansalaisuuden maatunnus, luokitus: Valtiot ja maat -luokitus, jossa on yhtenä koodivaihtoehtona 2-kirjaimiset koodit.
 
 #### `YleishYhteiso` — Koodi yleishyödyllisestä yhteisöstä, verotuksessa
 
-**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** RE, luokitus
+**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** luokitus, RE
 
 Koodi yleishyödyllisestä yhteisöstä, verotuksessa. Sallitut arvot:
 1 = kyllä,
@@ -355,7 +362,7 @@ Käsittely: Ei päivitetä vanhoille oikeudellisille yksiköille.
 
 #### `tilaPerus` — Perustietojen tila oikeudellisella yksiköllä
 
-**Classification:** perustiettila_2_2012_01_01 · **Group:** RE, johdettu, aputiedot_tekniset
+**Classification:** perustiettila_2_2012_01_01 · **Group:** aputiedot_tekniset, johdettu, RE
 
 Perustietojen tila oikeudellisella yksiköllä: Järjestelmän käyttämä tieto yksikön perustietojen käsittelyn tilasta. Perustiedot sisältävät mm. yksikön toimialan, toiminnan tilan ja osoitetietoja.
 
@@ -371,7 +378,7 @@ Perustietojen tila oikeudellisella yksiköllä: Järjestelmän käyttämä tieto
 
 #### `oikMuoto` — Oikeudellisen yksikön oikeudellinen (juridinen) muoto yritysrekisterissä
 
-**Classification:** oikeudell_muoto_1_1984_01_01 · **Group:** luokitus, RE
+**Classification:** oikeudell_muoto_1_1984_01_01 · **Group:** RE, luokitus
 
 Oikeudellisen yksikön oikeudellinen (juridinen) muoto yritysrekisterissä. Verohallinnon oikeudellinen muoto muunnettu koneellisesti vastaamaan yritysrekisterissä käytettyä luokitusta.
 
@@ -401,7 +408,7 @@ Oikeudellisen yksikön oikeudellinen (juridinen) muoto yritysrekisterissä. Vero
 
 #### `omtyyppi` — Omistajatyyppi oikeudellisella yksiköllä
 
-**Classification:** omistajatyyppi_1_1995_01_01 · **Group:** RE, luokitus
+**Classification:** omistajatyyppi_1_1995_01_01 · **Group:** luokitus, RE
 
 Omistajatyyppi oikeudellisella yksiköllä. Johdetaan / muokataan oikeudellisesta muodosta. 
 
@@ -414,7 +421,7 @@ Omistajatyyppi oikeudellisella yksiköllä. Johdetaan / muokataan oikeudellisest
 
 #### `sektoriluokka` — Oikeudellisen yksikön sektoriluokka
 
-**Classification:** sektoriluokitus_11_2013_01_01 · **Group:** luokitus, RE
+**Classification:** sektoriluokitus_11_2013_01_01 · **Group:** RE, luokitus
 
 Oikeudellisen yksikön sektoriluokka. Luokitus, jossa yksiköt jaetaan omistajuuden, toiminnan tarkoituksen ja rahoitustavan perusteella eri sektoreihin.
 
@@ -511,7 +518,7 @@ Sektoriluokan muutos-/alkupäivämäärä
 
 #### `toiminnallisuudenTila` — Oikeudellisen yksikön toiminnallisuuden tila
 
-**Classification:** toimtila_2_2012_01_01 · **Group:** luokitus, RE
+**Classification:** toimtila_2_2012_01_01 · **Group:** RE, luokitus
 
 Oikeudellisen yksikön toiminnallisuuden tila
 
@@ -523,7 +530,7 @@ Oikeudellisen yksikön toiminnallisuuden tila
 
 #### `tol2008` — Toimiala (TOL2008)
 
-**Classification:** toimiala_1_2008_01_01 · **Group:** luokitus, RE
+**Classification:** toimiala_1_2008_01_01 · **Group:** RE, luokitus
 
 Toimialaluokitus TOL 2008:n mukainen toimialakoodi, joka määräytyy oikeudellisen yksikön toiminnan perusteella. Monitoimipaikkaisella oikeudellisella yksiköllä koodi ilmaisee yksikön päätoimialaa, joka määräytyy ohjelmallisesti toimipaikkojen toimiala- ym. tiedoista.
 
@@ -540,13 +547,13 @@ Julkisen sektorin toimijoille toimiala oikeudellisen yksikön tasolla on yleens�
 
 #### `verohTol2008` — Verohallinnon antama toimialakoodi (TOL2008) oikeudelliselle yksikölle
 
-**Classification:** toimiala_1_2008_01_01 · **Group:** luokitus, RE
+**Classification:** toimiala_1_2008_01_01 · **Group:** RE, luokitus
 
 Verohallinnon antama toimialakoodi (TOL2008) oikeudelliselle yksikölle
 
 #### `kotikunta` — Oikeudellisen yksikön virallisen asuin-/kotikunnan kuntakoodi
 
-**Group:** RE, luokitus
+**Group:** luokitus, RE
 
 Oikeudellisen yksikön virallisen asuin-/kotikunnan kuntakoodi. (Asuinkunta voi olla myös ns. keinokunta, koodi 200.) Kunkin vuoden / hetken tilanne on omana kuntakoodistonaan TK:n luokituseditorissa.
 
@@ -612,7 +619,7 @@ ALV-velvollisen ulkomaisen toiminnan lopetuspäivä
 
 #### `MuokALVVelv` — Muokattu liiketoiminnasta ALV-velvollisuus
 
-**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** luokitus, RE
+**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** RE, luokitus
 
 Indikaattorimuuttuja liiketoiminnasta arvonlisäverovelvollisuudelle
 1	Kyllä	
@@ -621,7 +628,7 @@ Indikaattorimuuttuja liiketoiminnasta arvonlisäverovelvollisuudelle
 
 #### `MuokTyonant` — Muokattu työnantajuus (TA-rooli)
 
-**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** RE, luokitus
+**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** luokitus, RE
 
 Indikaattorimuuttuja (säännölliselle) työnantajuudelle (ei koske satunnaista työnantajuutta)
 1	Kyllä	
@@ -630,7 +637,7 @@ Indikaattorimuuttuja (säännölliselle) työnantajuudelle (ei koske satunnaista
 
 #### `MuokEnnakonperYks` — Muokattu ennakkoperintärekisteriin kuuluminen (EPR-rooli)
 
-**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** luokitus, RE
+**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** RE, luokitus
 
 Indikaattorimuuttuja ennakkoperintärekisteriin (EPR) kuulumiselle
 1	Kyllä	
@@ -639,7 +646,7 @@ Indikaattorimuuttuja ennakkoperintärekisteriin (EPR) kuulumiselle
 
 #### `MuokAlkutuott` — Muokattu alkutuottajuudesta / taide-esineen tekijänä ALV-velvollisuus
 
-**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** RE, luokitus
+**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** luokitus, RE
 
 Indikaattorimuuttuja alkutuottajuudelle / taide-esineen tekijyydelle (ALT-rooli)
 1	Kyllä	
@@ -648,7 +655,7 @@ Indikaattorimuuttuja alkutuottajuudelle / taide-esineen tekijyydelle (ALT-rooli)
 
 #### `oikMuotoLahde` — Oikeudellisen (juridisen) muodon saantilähde
 
-**Group:** luokitus, RE
+**Group:** RE, luokitus
 
 Oikeudellisen (juridisen) muodon saantilähde
   1 Suorat tiedonkeruut
@@ -661,7 +668,7 @@ Oikeudellisen (juridisen) muodon saantilähde
 
 #### `omtyyppiLahde` — Omistajatyypin saantilähde
 
-**Group:** RE, luokitus
+**Group:** luokitus, RE
 
 Omistajatyypin saantilähde
   1 Suorat tiedonkeruut
@@ -674,7 +681,7 @@ Omistajatyypin saantilähde
 
 #### `sektoriluokkaLahde` — Sektoriluokan saantilähde
 
-**Group:** RE, luokitus
+**Group:** luokitus, RE
 
 Sektoriluokan saantilähde
   1 Suorat tiedonkeruut
@@ -687,7 +694,7 @@ Sektoriluokan saantilähde
 
 #### `ToiminnallisuudenTilaLahde` — Toiminnallisuuden tilan saantilähde
 
-**Group:** luokitus, RE
+**Group:** RE, luokitus
 
 Toiminnallisuuden tilan saantilähde
   1 Suorat tiedonkeruut
@@ -700,7 +707,7 @@ Toiminnallisuuden tilan saantilähde
 
 #### `tol2008Lahde` — Toimialatiedon (TOL 2008) saantilähde
 
-**Group:** RE, luokitus
+**Group:** luokitus, RE
 
 Toimialatiedon (TOL 2008) saantilähde
   1 Suorat tiedonkeruut
@@ -713,7 +720,7 @@ Toimialatiedon (TOL 2008) saantilähde
 
 #### `verohTol2008Lahde` — Verohallinnon (oman) toimialatiedon (TOL 2008) saantilähde
 
-**Group:** luokitus, RE
+**Group:** RE, luokitus
 
 Verohallinnon (oman) toimialatiedon (TOL 2008) saantilähde
   1 Suorat tiedonkeruut
@@ -726,7 +733,7 @@ Verohallinnon (oman) toimialatiedon (TOL 2008) saantilähde
 
 #### `kotikuntaLahde` — Kotikuntatiedon saantilähde
 
-**Group:** RE, luokitus
+**Group:** luokitus, RE
 
 Kotikuntatiedon saantilähde
   1 Suorat tiedonkeruut
@@ -739,13 +746,13 @@ Kotikuntatiedon saantilähde
 
 #### `paaOikYks` — Pää-(asiallinen) oikeudellinen yksikkö ao. yrityksessä (yritysyksikössä)
 
-**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** RE, luokitus
+**Classification:** vast_vaihtoehdo_69_2012_01_01 · **Group:** luokitus, RE
 
 Pää-(asiallinen) oikeudellinen yksikkö ao. yrityksessä (yritysyksikössä), luokitus. Luokitus. Koodit: 1 = Kyllä, on pääasiallinen oikeudellinen yksikkö, 0 = Ei ole.
 
 #### `MuokPorotVelv` — Muokattu ALV-velvollisuus porotaloudesta
 
-**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** luokitus, RE
+**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** RE, luokitus
 
 Indikaattorimuuttuja arvonlisäverovelvollisuudelle porotaloudesta
 1	Kyllä	
@@ -754,7 +761,7 @@ Indikaattorimuuttuja arvonlisäverovelvollisuudelle porotaloudesta
 
 #### `muokKiintVuokrVelv` — Muokattu ALV-velvollisuus kiinteistöjen vuokrauksesta
 
-**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** RE, luokitus
+**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** luokitus, RE
 
 Indikaattorimuuttuja arvonlisäverovelvollisuudelle kiinteistöjen vuokrauksesta 
 1	Kyllä	
@@ -763,7 +770,7 @@ Indikaattorimuuttuja arvonlisäverovelvollisuudelle kiinteistöjen vuokrauksesta
 
 #### `MuokUlkomVelv` — Muokattu ALV-velvollisuus ulkomaisesta toiminnasta
 
-**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** luokitus, RE
+**Classification:** vast_vaihtoehdo_70_2012_01_01 · **Group:** RE, luokitus
 
 Indikaattorimuuttuja arvonlisäverovelvollisuudelle ulkomaisesta toiminnasta  
 1	Kyllä	
@@ -784,7 +791,7 @@ Työnantajarekisterin lopetuspäivä (= säännöllisen työnantajuuden lopetusp
 
 #### `ToimLopMuoto` — Oikeudellisen yksikön toiminnan lopetusmuoto
 
-**Classification:** yrlopmuot_2_2012_01_01 · **Group:** re, luokitus
+**Classification:** yrlopmuot_2_2012_01_01 · **Group:** luokitus, re
 
 Oikeudellisen yksikön toiminnan lopetusmuoto
 11	Kuoleminen	
@@ -864,13 +871,6 @@ ALV-velvollinen esiintymispalkkioista, aloituspäivä
 #### `ALVVelvEsiintymispalkkioLopPvm` — ALV-velvollinen esiintymispalkkioista, lopetuspäivä
 
 ALV-velvollinen esiintymispalkkioista, lopetuspäivä
-
-#### `shnro_toissijtunnus` — Oikeudellisen yksikön toissijainen tunnus
-
-**Group:** tunnus, re
-
-Oikeudellisen yksikön toissijainen tunnus: 
-Henkilötunnuspohjaiset oikeudellisen yksikön (luonnollisten henkilöiden) tunnukset on viety toissijaisiksi tunnuksiksi. Näitä voidaan joskus hyödyntää toisten aineistojen linkittämisessä erityisesti yrittäjiin liittyen. Tunnus on muutettu Tilastokeskuksen suojatuksi henkilönumeroksi.
 
 ---
 

@@ -6,22 +6,24 @@
 - **Published:** 2020-08-28
 - **Organisation:** Työ- ja elinkeinoministeriö
 - **Variable count:** 39
-- **Observation count:** 15,293,186
+- **Observation count:** —
 - **Population:** Työnhakijat
 - **Source:** KEHA-keskuksen URA-aineistot
 - **Keywords:** työmarkkinat,työpaikat,työttömyys,työttömät,työvoimapolitiikka
 
 ## Description
 
-KEHA-keskus eli ELY-keskusten sekä TE-toimistojen kehittämis- ja hallintokeskus ylläpitää työhallinnon asiakaspalvelun tietojärjestelmää URAa. 
+Työllisyys-, kehittämis- ja hallintokeskus (KEHA-keskus) on ylläpitänyt työ- ja elinkeinohallinnon URA-asiakastietojärjestelmää vuosina 1998-2025. URA-järjestelmän käyttö päättyi toukokuussa 2025.
 
-URA-tietojärjestelmän osa-aineistoja ovat: Työtarjoukset avoimiin työpaikkoihin, Työtarjoukset palkkatukipaikkoihin, Suunnitelmat, Yhteydenottotavat, Palvelulinja, Sanssikortti, Maahanmuuttajien kielitaito, Kaikkien kielitaito) 
+URA-tietojärjestelmän osa-aineistoja ovat: Työtarjoukset avoimiin työpaikkoihin, Työtarjoukset palkkatukipaikkoihin, Suunnitelmat, Yhteydenottotavat, Palvelulinja (2024 asti), Sanssikortti, Maahanmuuttajien kielitaito, Kaikkien kielitaito.
 
 Muut kuin työnvälitystilaston tiedot on yhdistetty vuosien 2000 - 2010 ja  2011-2014 osalta, ja tämän jälkeen vuosittaiset aineistot ovat erikseen. Vuosien 2000-2010 tiedot on vain 8., 18. ja 28. päivinä syntyneille.  Vuosien 2000-2010 tiedostot, joista löytyy apvm- ja lpvm-muuttujat, on poimittu ehdolla, että työnhaku oli voimassa 2000-2010 ja se oli alkanut vuonna 1995 tai myöhemmin kun taas vuoden  2011 jälkeen tiedostot, joista löytyy apvm- ja lpvm-muuttujat, on poimittu ehdolla, että työnhaku oli voimassa vuonna 2011 tai myöhemmin, ja se oli alkanut vuonna 2000 tai myöhemmin. 
 
 Tiedot ovat URAssa  pääasiassa jaksoittain siten, että mahdolliset uudet tiedot esimerkiksi asiakkaan työllisyys- ja työttömyysjaksoista sekä asiakkaaseen kohdistetuista työvoimapoliittisista toimenpiteistä lisätään jo olemassa olevien tietojen rinnalle. Luokituksista työnhakijan asiointikieli ja kansalaisuus kirjataan järjestelmään kuitenkin niin, että esimerkiksi asiakkaan kansalaisuuden muuttuessa uusi koodi ei kirjaudu vanhan rinnalle vaan korvaa sen, jolloin vanhentunut tieto poistuu rekisteristä. *** URA-järjestelmästä on poistettu vanhentuneita tietoja ennen tietojen arkistointia. Siksi esimerkiksi vuosina 2000-2006 tehtyjen työtarjousten kaikki taustatiedot puuttuvat (mutta päivämäärät löytyvät)
 
-Tässä kuvauksessa on yhdistetty kaikkien osa-aineistojen muuttujakuvaukset. Valitsemalla muuttujaryhmää pystyy erottelemaan eri osa-aineistojen muuttujat. Tiedot päivittyvät Tilastokeskukseen tallennettuun tutkimusaineistoon kerran vuodessa. 
+Huom! Palvelulinjoista on luovuttu syksyllä 2024. Sanssikortti-taulu sisältää vain muutamia rivejä 2018 alkaen.
+
+Tässä kuvauksessa on yhdistetty kaikkien osa-aineistojen muuttujakuvaukset. Valitsemalla muuttujaryhmää pystyy erottelemaan eri osa-aineistojen muuttujat. Valmisaineiston tiedot on päivitetty vuosittain. 
 
 Aineistojen käsittely tapahtuu FIONA etäkäyttöjärjestelmässä. Käyttölupaa aineistoon haetaan Tilastokeskuksesta.
 
@@ -29,14 +31,14 @@ Aineistojen käsittely tapahtuu FIONA etäkäyttöjärjestelmässä. Käyttölup
 
 | Identifier | Name | Unit | Classification | Group |
 |---|---|---|---|---|
-| `hid_e` | Suojattu henkilön yksilöivä tunniste | — | — | Kaikkien_kielitaito, Maahanmuuttajien_kielitaito, Palkkatukipaikat, Palvelulinja, Sanssikortti, Suunnitelmat, Tyotarjoukset, Yhteydenottotavat |
-| `yrtun_s` | Työnantajan suojattu tunnus | — | — | Palkkatukipaikat, Tyotarjoukset |
+| `hid_e` | Suojattu henkilön yksilöivä tunniste | — | — | Yhteydenottotavat, Tyotarjoukset, Suunnitelmat, Sanssikortti, Palvelulinja, Palkkatukipaikat, Maahanmuuttajien_kielitaito, Kaikkien_kielitaito |
+| `yrtun_s` | Työnantajan suojattu tunnus | — | — | Tyotarjoukset, Palkkatukipaikat |
 | `syntyv` | Syntymävuosi | — | — | Vaestorakenne |
 | `sukup` | Sukupuoli | — | sukupuoli_2_1970_01_01 | Vaestorakenne |
 | `aidinkielikoodi` | Äidinkieli | — | — | Maahanmuuttajien_kielitaito |
 | `allekpvm` | Allekirjoituspäivämäärä | — | — | Suunnitelmat |
-| `ammattikoodi` | Työn ammatti | — | — | Palkkatukipaikat, Tyotarjoukset |
-| `apvm` | Työnhaun alkamispäivä | — | — | Palvelulinja, Sanssikortti |
+| `ammattikoodi` | Työn ammatti | — | — | Tyotarjoukset, Palkkatukipaikat |
+| `apvm` | Työnhaun alkamispäivä | — | — | Sanssikortti, Palvelulinja |
 | `hakijanaidinkieli` | Hakijan äidinkieli | — | — | Maahanmuuttajien_kielitaito |
 | `ilmoitusnumero` | ilmoitusnumero | — | — | Tyotarjoukset |
 | `kansalaisuus` | Kansalaisuus muu kuin suomi | — | — | Maahanmuuttajien_kielitaito |
@@ -45,41 +47,41 @@ Aineistojen käsittely tapahtuu FIONA etäkäyttöjärjestelmässä. Käyttölup
 | `kielisuulltaso` | Suullinen taito | — | — | Kaikkien_kielitaito |
 | `kielitaito` | Kielitaito | — | — | Maahanmuuttajien_kielitaito |
 | `kieliyleinentaso` | Kielitaidon yleinen taso | — | — | Maahanmuuttajien_kielitaito |
-| `kuntakoodi` | Työtarjouksen työpaikan sijaintikunta | — | — | Tyotarjoukset, Palkkatukipaikat |
-| `lpvm` | Työnhaun päättymispäivä | — | — | Sanssikortti, Palvelulinja |
+| `kuntakoodi` | Työtarjouksen työpaikan sijaintikunta | — | — | Palkkatukipaikat, Tyotarjoukset |
+| `lpvm` | Työnhaun päättymispäivä | — | — | Palvelulinja, Sanssikortti |
 | `oppisopimus` | Työtarjous on oppisopimuspaikkaan | — | — | Tyotarjoukset |
-| `osoitettupvm` | Työtarjouksen päivämäärä | — | — | Tyotarjoukset, Palkkatukipaikat |
+| `osoitettupvm` | Työtarjouksen päivämäärä | — | — | Palkkatukipaikat, Tyotarjoukset |
 | `segmenttikoodi` | Segmentti | — | — | Palvelulinja |
 | `segmenttipvm` | Segmenttipäivämäärä | — | — | Palvelulinja |
 | `sijmahdnumero` | Sijoitusmahdollisuus | — | — | Palkkatukipaikat |
 | `sijtyoaikakoodi` | Sijoitustyöpaikan työn työaika | — | — | Palkkatukipaikat |
-| `toimiala` | Työnantajan toimiala | — | — | Tyotarjoukset, Palkkatukipaikat |
+| `toimiala` | Työnantajan toimiala | — | — | Palkkatukipaikat, Tyotarjoukset |
 | `toimikoodi` | Suunnitelmassa sovitetut tehtävä | — | — | Suunnitelmat |
 | `toimipvm` | Päivämäärä, mihin mennässä tehtävä on suoritettava | — | — | Suunnitelmat |
 | `toimkasitelty` | Onko tehtävä toteutunut vai ei | — | — | Suunnitelmat |
 | `toimsuunlaji` | Suunnitelman laji | — | — | Suunnitelmat |
 | `toimviimpvm` | Tarkistuspäivämäärä | — | — | Suunnitelmat |
-| `tuloskoodi` | Työtarjouksen tulos | — | — | Tyotarjoukset, Palkkatukipaikat |
+| `tuloskoodi` | Työtarjouksen tulos | — | — | Palkkatukipaikat, Tyotarjoukset |
 | `tyoaikakoodi` | Työn työaika | — | — | Tyotarjoukset |
-| `tyok_apvm` | Työllisyyskoodin alkamispvm | — | — | Tyotarjoukset, Palkkatukipaikat |
-| `tyok_lpvm` | Työllisyyskoodin loppumispvm | — | — | Palkkatukipaikat, Tyotarjoukset |
-| `tyollkoodi` | Työllisyyskoodi | — | — | Palkkatukipaikat, Tyotarjoukset |
+| `tyok_apvm` | Työllisyyskoodin alkamispvm | — | — | Palkkatukipaikat, Tyotarjoukset |
+| `tyok_lpvm` | Työllisyyskoodin loppumispvm | — | — | Tyotarjoukset, Palkkatukipaikat |
+| `tyollkoodi` | Työllisyyskoodi | — | — | Tyotarjoukset, Palkkatukipaikat |
 | `tyonkestokoodi` | Työn kesto | — | — | Tyotarjoukset |
 | `tyosuhttyyppi` | Työsuhteen tyyppi | — | — | Tyotarjoukset |
-| `yhtottopvm` | Yhteydenottopäivämäärä | — | — | Yhteydenottotavat, Sanssikortti |
+| `yhtottopvm` | Yhteydenottopäivämäärä | — | — | Sanssikortti, Yhteydenottotavat |
 | `yhtottotapa` | Yhteydenottotapa (uuden koodit käytössä 5.12.2010 alkaen) | — | — | Yhteydenottotavat |
 
 ### Variable definitions
 
 #### `hid_e` — Suojattu henkilön yksilöivä tunniste
 
-**Group:** Kaikkien_kielitaito, Maahanmuuttajien_kielitaito, Palkkatukipaikat, Palvelulinja, Sanssikortti, Suunnitelmat, Tyotarjoukset, Yhteydenottotavat
+**Group:** Yhteydenottotavat, Tyotarjoukset, Suunnitelmat, Sanssikortti, Palvelulinja, Palkkatukipaikat, Maahanmuuttajien_kielitaito, Kaikkien_kielitaito
 
 Tilastokeskuksessa muodostettu suojattu henkilön yksilöivä tunniste, joka on sama kaikissa henkilövalmisaineistoissa. Yhtenäisesti suojattu hid_e -tunnus mahdollistaa henkilöä koskevien tietojen yhdistämisen eri vuosien ja aineistojen välillä.
 
 #### `yrtun_s` — Työnantajan suojattu tunnus
 
-**Group:** Palkkatukipaikat, Tyotarjoukset
+**Group:** Tyotarjoukset, Palkkatukipaikat
 
 #### `syntyv` — Syntymävuosi
 
@@ -107,13 +109,13 @@ Poiminta tehdään tämän mukaan
 
 #### `ammattikoodi` — Työn ammatti
 
-**Group:** Palkkatukipaikat, Tyotarjoukset
+**Group:** Tyotarjoukset, Palkkatukipaikat
 
 Tarjotun työn ammatti : Työnhakijan ammatin luokittelemiseen käytetään Pohjoismaiseen ammattiluokitukseen (Nordisk Yrkesklassificering, NYK) perustuvaa luokitusta, jonka sisältö on pyritty muokkaamaan mahdollisimman hyvin Suomen oloja vastaavaksi. Työ- ja elinkeinoministeriön käyttämä ammattiluokitus poikkeaa jonkin verran Tilastokeskuksen vastaavasta.
 
 #### `apvm` — Työnhaun alkamispäivä
 
-**Group:** Palvelulinja, Sanssikortti
+**Group:** Sanssikortti, Palvelulinja
 
 #### `hakijanaidinkieli` — Hakijan äidinkieli
 
@@ -185,13 +187,13 @@ X = Kielitaitoa ei ole testattu
 
 #### `kuntakoodi` — Työtarjouksen työpaikan sijaintikunta
 
-**Group:** Tyotarjoukset, Palkkatukipaikat
+**Group:** Palkkatukipaikat, Tyotarjoukset
 
 Rekisterissä kuntakoodeina käytetään Tilastoikeskuksen ylläpitämiä 3-numeroisia kuntakoodeja. Jos työnhakijan asuinpaikka on työnhaun alussa Ruotsissa, merkitään kuntakoodiksi 198, tai Norjassa, merkitään 197, tai muualla ulkomailla, merkitään 200. Katso Tilastokeskus alueluokitukset
 
 #### `lpvm` — Työnhaun päättymispäivä
 
-**Group:** Sanssikortti, Palvelulinja
+**Group:** Palvelulinja, Sanssikortti
 
 #### `oppisopimus` — Työtarjous on oppisopimuspaikkaan
 
@@ -199,7 +201,7 @@ Rekisterissä kuntakoodeina käytetään Tilastoikeskuksen ylläpitämiä 3-nume
 
 #### `osoitettupvm` — Työtarjouksen päivämäärä
 
-**Group:** Tyotarjoukset, Palkkatukipaikat
+**Group:** Palkkatukipaikat, Tyotarjoukset
 
 Poiminta tehty tämän mukaan
 
@@ -234,7 +236,7 @@ Sijoitusmahdollisuus on työpaikkakoodi, johon mahdollisesti henkilö sijoitetaa
 
 #### `toimiala` — Työnantajan toimiala
 
-**Group:** Tyotarjoukset, Palkkatukipaikat
+**Group:** Palkkatukipaikat, Tyotarjoukset
 
 työnantajan toimiala eli ei työpaikan toimiala: toimialaluokitus. Katso Tilastokeskus henkilöluokitukset
 
@@ -360,7 +362,7 @@ työnantajan toimiala eli ei työpaikan toimiala: toimialaluokitus. Katso Tilast
 
 #### `tuloskoodi` — Työtarjouksen tulos
 
-**Group:** Tyotarjoukset, Palkkatukipaikat
+**Group:** Palkkatukipaikat, Tyotarjoukset
 
 01 = Työnvälitys  
 02 = Paikka täytetty  
@@ -394,19 +396,19 @@ työnantajan toimiala eli ei työpaikan toimiala: toimialaluokitus. Katso Tilast
 
 #### `tyok_apvm` — Työllisyyskoodin alkamispvm
 
-**Group:** Tyotarjoukset, Palkkatukipaikat
+**Group:** Palkkatukipaikat, Tyotarjoukset
 
 ko. työllisyyskoodin alkamispäivä
 
 #### `tyok_lpvm` — Työllisyyskoodin loppumispvm
 
-**Group:** Palkkatukipaikat, Tyotarjoukset
+**Group:** Tyotarjoukset, Palkkatukipaikat
 
 ko. työllisyyskoodin loppumispäivä
 
 #### `tyollkoodi` — Työllisyyskoodi
 
-**Group:** Palkkatukipaikat, Tyotarjoukset
+**Group:** Tyotarjoukset, Palkkatukipaikat
 
 Hakijan työllisyyskoodi sillä hetkellä kun työtarjous tehty: 
 00 = työssä oleva, työllistetty
@@ -444,7 +446,7 @@ Työsuhteen tyyppi eli ei työpaikan tyyppi
 
 #### `yhtottopvm` — Yhteydenottopäivämäärä
 
-**Group:** Yhteydenottotavat, Sanssikortti
+**Group:** Sanssikortti, Yhteydenottotavat
 
 Poiminta tehty tämän mukaan yhteydenottotavat-tiedostossa
 

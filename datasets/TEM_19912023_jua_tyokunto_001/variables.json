@@ -27,7 +27,7 @@
     {
       "identifier": "dgnkdh",
       "variablename": "Diagnoosikoodi",
-      "conceptdef": "Tilastojärjestelmässä käytössä on kansainvälisen tautiluokituksen luokkia yhdistelemällä muodostettava diagnoosiluokitus. Diagnoosiluokka merkitään ainoastaan niistä työnhakijoista, joiden mahdollisuudet työn saamiseen tai työssä pysymiseen ovat huomattavasti vähentyneet asianmukaisesti todetun vamman, sairauden tai vajavuuden takia 01=TARTUNTATAUDIT, 02=KASVAIMET, 03=AINEENVAIHDUNTASAIRAUDET, 04=VEREN JA VERTAMUOD.EL SAIRAUD., 05=MIELENTERVEYDEN HÄIRIÖT, 06=HERMOSTON JA AISTIEN TAUDIT, 07=VERENKIERTOELINTEN TAUDIT, 08=HENGITYSELINTEN TAUDIT, 09=RUUANSULATUSELINTEN SAIRAUDET, 10=VIRTSA- JA SUKUELINTEN TAUDIT, 12=IHON JA IHONALAISKUD. TAUDIT, 13=TUKI- JA LIIKUNTAELIN. TAUDIT, 14=SYNNYNNÄISET EPÄMUODOSTUMAT, 16=VAIKEASTI MÄÄRITELTÄV. TILAT, 17=VAMMAT JA MYRKYTYKSET, 20=DIAGNOOSIA EI MÄÄRITELTY,",
+      "conceptdef": "Tilastojärjestelmässä käytössä on kansainvälisen tautiluokituksen luokkia yhdistelemällä muodostettava diagnoosiluokitus. Diagnoosiluokka merkitään ainoastaan niistä työnhakijoista, joiden mahdollisuudet työn saamiseen tai työssä pysymiseen ovat huomattavasti vähentyneet asianmukaisesti todetun vamman, sairauden tai vajavuuden takia 01=TARTUNTATAUDIT, 02=KASVAIMET, 03=AINEENVAIHDUNTASAIRAUDET, 04=VEREN JA VERTAMUOD.EL SAIRAUD., 05=MIELENTERVEYDEN HÄIRIÖT, 06=HERMOSTON JA AISTIEN TAUDIT, 07=VERENKIERTOELINTEN TAUDIT, 08=HENGITYSELINTEN TAUDIT, 09=RUUANSULATUSELINTEN SAIRAUDET, 10=VIRTSA- JA SUKUELINTEN TAUDIT, 12=IHON JA IHONALAISKUD. TAUDIT, 13=TUKI- JA LIIKUNTAELIN. TAUDIT, 14=SYNNYNNÄISET EPÄMUODOSTUMAT, 16=VAIKEASTI MÄÄRITELTÄV. TILAT, 17=VAMMAT JA MYRKYTYKSET, 20=DIAGNOOSIA EI MÄÄRITELTY, (09/2024 alkaen:) U00-U99 Diagnoosikoodeja erityistapauksille",
       "measunit": null,
       "classification": null,
       "variablegroups": "YHDIAG"
@@ -91,7 +91,7 @@
     {
       "identifier": "karkd2",
       "variablename": "Arviointilaji",
-      "conceptdef": "Työkunnon arviointilaji (vuodesta 2013 alkaen) 01=OHJAUSKESKUSTELU, 02=YHTEYDENOTTO, 03=TESTAUS, 04=KOTITEHTÄVÄ, 05=OHJAUKSELLINEN RYHMÄ, 06=LUOTTAMUKSELLINEN NEUVOTTELU, 10=KORVATTU TE-TOIMISTOSSA KÄYNTI, 11=NEUVOTTELU, 12=LAUSUNTO, 20=TYÖKOKEILU TYÖPAIKALLA, 21=TYÖKOKEILU TYÖPAJASSA, 30=TYÖKYVYN TUTKIMUS JA ARVIOINTI, 32=TYÖKYVYN KONSULTAATIO, 36=KOULUTUSKOKEILU, 38=TYÖOLOSUHTEIDEN JÄRJESTELYTUKI, 40=KÄS. KUNTOUT. ASIAKASYHTEISTYÖRYHMÄSSÄ, 41=TUTUSTUMISKÄYNTI TYÖVOIMAKOULUTUKSEEN, 50=YRITYSIDEAN ARVIOINTI, 60=OSAAMIS- JA AMMATTITAITOKARTOITUS, 70=MUU ASIANTUNTIJA-ARVIO,  - =Tuntematon",
+      "conceptdef": "Työkunnon arviointilaji (vuodesta 2013 alkaen) 01=OHJAUSKESKUSTELU, 02=YHTEYDENOTTO, 03=TESTAUS, 04=KOTITEHTÄVÄ, 05=OHJAUKSELLINEN RYHMÄ, 06=LUOTTAMUKSELLINEN NEUVOTTELU, 10=KORVATTU TE-TOIMISTOSSA KÄYNTI, 11=NEUVOTTELU, 12=LAUSUNTO, 20=TYÖKOKEILU TYÖPAIKALLA, 21=TYÖKOKEILU TYÖPAJASSA, 30=TYÖKYVYN TUTKIMUS JA ARVIOINTI, 32=TYÖKYVYN KONSULTAATIO, 36=KOULUTUSKOKEILU, 38=TYÖOLOSUHTEIDEN JÄRJESTELYTUKI, 40=KÄS. KUNTOUT. ASIAKASYHTEISTYÖRYHMÄSSÄ, 41=TUTUSTUMISKÄYNTI TYÖVOIMAKOULUTUKSEEN, 50=YRITYSIDEAN ARVIOINTI, 60=OSAAMIS- JA AMMATTITAITOKARTOITUS, 70=MUU ASIANTUNTIJA-ARVIO,  - =Tuntematon. HUOM! Tilastovuonna 2025 URA:sta TMT:iin siirtymisen myötä tieto löytyy jatkossa taulusta KEHA_TYONHAKU: YLPALVELUSSAOLO. Vastaavuudet karkd2 ja palvelutyyppikoodi koodien välillä URA=TMT: 11=20, 20=25,3, 36=26,4, 30=17, 50=16, 60=15, 70=18,",
       "measunit": null,
       "classification": null,
       "variablegroups": "YTKUNTO"

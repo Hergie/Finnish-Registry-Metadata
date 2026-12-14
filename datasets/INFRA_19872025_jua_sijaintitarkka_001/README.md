@@ -15,7 +15,7 @@
 INFRA_SIJAINTI_TARKKA-valmisaineisto sisältää sijaintitietoja muun muassa kunnan, postinumeroalueen sekä 1 km x 1 km ja 250 x 250 metrin ruutujen mukaan.
 
 <b> Valmisaineiston tarkentava nimi </b> 
-Sijaintitiedot henkilötietovarastossa olevista asuinrakennuksista yhdistettynä väestöön kuuluviin asukkaisiin (INFRA_SIJAINTI_TARKKA)
+Sijaintitiedot henkilötietovarannossa olevista asuinrakennuksista yhdistettynä väestöön kuuluviin asukkaisiin (INFRA_SIJAINTI_TARKKA)
 
 <b> Aineiston koostaminen, tietolähteet ja perusjoukko </b> 
 Aineisto sisältää Tilastokeskuksen henkilötietovarastossa olevien rakennusten sijaintitiedot yhdistettynä asukkaaseen, eli kunkin vuoden viimeisenä päivänä Suomessa vakituisesti asuneeseen väestöön. Tiedot ovat peräisin Digi- ja väestötietoviraston väestötietojärjestelmästä.
@@ -28,6 +28,8 @@ Käyttölupa tämän tarkemman tason versioon edellyttää vahvoja tutkimukselli
 Rakennusten koordinaattitietoja ei saa koskaan ottaa ulos etäkäyttöjärjestelmästä. Ruututasolle tai muulle aluetasolle aggregoituja tietoja voidaan antaa ulos etäkäyttöjärjestelmästä vain silloin, kun alueella on vähintään 10 henkilöä. Kokonaista ruutuaineistoa ei saa julkaista. Ruutuihin tai muihin maantieteellisiin alueisiin perustuvia tietoja voidaan julkaista silloin, kun yksittäisiä henkilöitä tai asuntokuntia ei voi tunnistaa. Julkaistavien tietojen tulee olla aggregoituja suuremmalle aluetasolle, suhteutettuja, tai muulla tavalla käsiteltyjä siten, että suora ja epäsuora tunnistaminen on estetty.
 
 INFRA-moduuli on tarkoitettu asumiseen liittyvän paikkatiedon tarkasteluun. On kuitenkin huomioitava, että rakennusten tarkkojen sijaintitietojen perusteella myös rakennuksissa sijaitsevien yritysten ja toimipaikkojen sijainti voi tarkentua. Tämän vuoksi INFRA-moduuliin voidaan yhdistää yrityksistä ja toimipaikoista ainoastaan tilastolain 18 §:ssä lueteltuja julkisia tietoja. 
+
+Laitosväestö sisältyy aineistoon niiltä osin, kun laitoksen sijainti on tiedossa. Tämä voi aiheuttaa muutoksia ruutujen väestömäärissä vuosien välillä.
 
 Tilastovuoden 2025 päivityksen yhteydessä on tehty takautuvia muutoksia päivittämällä suojausta ja lisäämällä pysyvä rakennustunnus -muuttuja (prt).
 
