@@ -102,7 +102,7 @@ Vuorottelukorvausta saavan suojattu henkilötunnus niille, joille ei pystytä yh
 
 **Group:** YPAIKKA
 
-Ammattiluokitus: https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
+Ammattikoodeja voi pyytää tutkijapalveluista sähköpostitse.
 
 #### `hlokd` — Henkilökunnan kokoluokka
 

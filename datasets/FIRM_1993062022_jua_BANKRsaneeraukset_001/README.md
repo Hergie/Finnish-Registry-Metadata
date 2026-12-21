@@ -13,33 +13,59 @@
 
 ## Description
 
-Tutkimuskäyttöön on suojattu yrityssaneeraukset-tilaston perusaineisto alkaen vuodesta 06/1993.
+FIRM_BANKR Yrityssaneeraukset -aineisto sisältää tietoa yrityssaneerausasioista. Aineistosta on käytetty aiemmin myös tunnusta YA262. 
 
-Tilasto vireille tulleista yrityssaneerauksista ja käräjäoikeuksiin saapuneista yrityssaneerausasioista sekä päättyneitä asioita kuvaavat tiedot julkaistaan kerran vuodessa.
+<b>Valmisaineiston tarkentava nimi </b> 
 
-Vireille pannuilla yrityssaneerauksilla tarkoitetaan kalenterivuoden aikana yrityssaneeraukseen haettuja yrityksiä ja yhteisöjä.
+Konkurssiin ja yrityssaneeraukseen haetut yritykset ja yhteisöt, käräjäoikeustietoja konkurssihakemuksista sekä yrityssaneerauksista. 
 
-Samaa yritystä voidaan vuoden aikana hakea yrityssaneeraukseen useiden eri velkojien toimesta. Hakemusten määrä on aina suurempi kuin tilastoissa esitetty vireille pantujen yrityssaneerausten määrä.
+<b> Aineiston koostaminen, tietolähteet ja perusjoukko </b> 
 
-Kalenterivuoden ensimmäinen yrityssaneeraushakemus tilastoidaan vireille pantuna yrityssaneerauksena. Kalenterivuonna saapuneet samaa yritystä tai yhteisöä koskevat muut hakemukset näkyvät tilastoissa ainoastaan loppuun käsitellyissä asioissa. Vuoden ensimmäinen samaa yritystä koskeva saneeraushakemus saa aineistossa muuttujan PRIT arvoksi 1 (ja myöhemmät PRIT=0), joten tarkasteluun voidaan tarvittaessa valita vain yksi havainto (hakemus) kullekin aineiston yritykselle.
+Tutkimuskäyttöön tarkoitettu suojattu yrityssaneeraukset-tilaston perusaineisto alkaen vuodesta 06/1993. 
 
-Loppuun käsitellyillä yrityssaneerausasioilla tarkoitetaan Tilastokeskuksen yrityssaneeraustilastossa käräjäoikeuksissa loppuun käsiteltyjä yrityssaneerausasioita. Yrityssaneeraustilastossa tilastoidaan yrityssaneeraushakemusten lisäksi myös muut käräjäoikeuksissa käsitellyt yrityssaneerausasiat.
+Tilastokeskukselle toimitetaan oikeusministeriön kautta kuukausittain tiedot käräjäoikeuksissa vireille tulleista yrityssaneerausasioista ja käräjäoikeuksissa loppuun käsitellyistä yrityssaneerausasioista. Aineisto on kokonaisaineisto. Tiedot saadaan käräjäoikeuksien asiankäsittelyjärjestelmästä, josta käytetään lyhennettä Tuomas. Tuomas-järjestelmä otettiin käyttöön 1.12.1993. Tilastokeskuksessa yrityssaneeraukseen haettuun yritykseen yhdistetään sitä kuvaavat taustatiedot, kuten toimiala ja henkilökunnan määrä. 
 
-Loppuun käsiteltyjä yrityssaneerausasioita koskevat tilastot kuvaavat eri perusjoukkoa kuin vireille pannut yrityssaneeraukset. Loppuun käsitellyt asiat sisältävät jo tilastovuotta aiemmin vireille tulleita asioita ja vastaavasti osa tilastovuonna vireille tulleista asioista käsitellään loppuun vasta tulevina vuosina.
+Tietojen lähteenä olevan käräjäoikeuksien Tuomas -kirjaamisjärjestelmän kirjamaisohjeet ovat lisäksi saatavilla täältä: www.finlex.fi/data/normit/31061/tuomaskirjaamisohje2007.pdf 
 
-Vuoden 1993 helmikuussa (8.2.1993) tuli voimaan uusi laki yrityksen saneerauksesta. Lailla pyritään korjaamaan taloudellisiin vaikeuksiin joutuneiden yritysten taloudellista asemaa.
+<b> Huomioitavaa aineistosta ja sen käytöstä </b> 
 
-Yritysten saneerausmenettely on vaihtoehto yrityksen konkurssille. Menettely tähtää elinkelpoisen yrityksen toiminnan jatkumisen turvaamiseen. Tuomioistuimen harkinnassa on päättää, onko yrityksellä elinmahdollisuuksia saneerattuna.
+Vireille pannuilla yrityssaneerauksilla tarkoitetaan kalenterivuoden aikana yrityssaneeraukseen haettuja yrityksiä ja yhteisöjä. 
 
-Sen jälkeen kun laki yrityksen saneerauksesta tuli voimaan, velkojat eivät enää ole voineet ajaa konkurssiin elinkelpoista yritystä. Saneerausmenettely syrjäyttää konkurssin, jos saneeraukselle on tuomioistuimen arvion mukaan olemassa edellytykset.
+Samaa yritystä voidaan vuoden aikana hakea yrityssaneeraukseen useiden eri velkojien toimesta. Hakemusten määrä on aina suurempi kuin tilastoissa esitetty vireille pantujen yrityssaneerausten määrä. 
 
-Konkurssi voidaan torjua tekemällä saneeraushakemus ennen kuin konkurssiinasettamispäätös on tehty. Samoin, jos saneeraushakemus on tehty ja yritystä haetaan konkurssiin, on konkurssihakemuksen käsittelyä lykättävä, kunnes päätös saneerausmenettelyn aloittamisesta on tehty. Konkurssimenettely voidaan jatkossa käynnistää uudelleen, mikäli velallinen laiminlyö maksuohjelman mukaiset velanmaksut tai osoittautuu maksukyvyttömäksi.
+Kalenterivuoden ensimmäinen yrityssaneeraushakemus tilastoidaan vireille pantuna yrityssaneerauksena. Kalenterivuonna saapuneet samaa yritystä tai yhteisöä koskevat muut hakemukset näkyvät tilastoissa ainoastaan loppuun käsitellyissä asioissa. Vuoden ensimmäinen samaa yritystä koskeva saneeraushakemus saa aineistossa muuttujan PRIT arvoksi 1 (ja myöhemmät PRIT=0), joten tarkasteluun voidaan tarvittaessa valita vain yksi havainto (hakemus) kullekin aineiston yritykselle. 
 
-Tilastokeskukselle toimitetaan oikeusministeriön kautta kuukausittain tiedot käräjäoikeuksissa vireille tulleista yrityssaneerausasioista ja käräjäoikeuksissa loppuun käsitellyistä yrityssaneerausasioista. Aineisto on kokonaisaineisto. Tiedot saadaan käräjäoikeuksien asiankäsittelyjärjestelmästä, josta käytetään lyhennettä Tuomas. Tuomas-järjestelmä otettiin käyttöön 1.12.1993. Tilastokeskuksessa yrityssaneeraukseen haettuun yritykseen yhdistetään sitä kuvaavat taustatiedot, kuten toimiala ja henkilökunnan määrä.
+Loppuun käsiteltyjä yrityssaneerausasioita koskevat tilastot kuvaavat eri perusjoukkoa kuin vireille pannut yrityssaneeraukset. Loppuun käsitellyt asiat sisältävät jo tilastovuotta aiemmin vireille tulleita asioita ja vastaavasti osa tilastovuonna vireille tulleista asioista käsitellään loppuun vasta tulevina vuosina. 
 
-Yrityssaneerausaineistossa saneeraukseen joutumisen saa datasta poimimalla mukaan tapaukset, joilla on lopullisen päätöksen päivämäärä (lppv), asia on ’3010’ (velkajärjestelyhakemus) ja ratkaisun tyyppi on ”saneerausohjelma vahvistettu” (rkod = ’21’).
+Yrityssaneerausaineistossa saneeraukseen joutumisen saa datasta poimimalla mukaan tapaukset, joilla on lopullisen päätöksen päivämäärä (lppv), asia on ’3010’ (velkajärjestelyhakemus) ja ratkaisun tyyppi on ”saneerausohjelma vahvistettu” (rkod = ’21’). 
 
-Tietojen lähteenä olevan käräjäoikeuksien Tuomas -kirjaamisjärjestelmän kirjamaisohjeet ovat lisäksi saatavilla täältä: www.finlex.fi/data/normit/31061/tuomaskirjaamisohje2007.pdf
+Loppuun käsitellyillä yrityssaneerausasioilla tarkoitetaan Tilastokeskuksen yrityssaneeraustilastossa käräjäoikeuksissa loppuun käsiteltyjä yrityssaneerausasioita. Yrityssaneeraustilastossa tilastoidaan yrityssaneeraushakemusten lisäksi myös muut käräjäoikeuksissa käsitellyt yrityssaneerausasiat. 
+
+Lisäksi taustatietoa aineiston tulkintaan: Vuoden 1993 helmikuussa (8.2.1993) tuli voimaan uusi laki yrityksen saneerauksesta. Lailla pyritään korjaamaan taloudellisiin vaikeuksiin joutuneiden yritysten taloudellista asemaa. 
+
+Yritysten saneerausmenettely on vaihtoehto yrityksen konkurssille. Menettely tähtää elinkelpoisen yrityksen toiminnan jatkumisen turvaamiseen. Tuomioistuimen harkinnassa on päättää, onko yrityksellä elinmahdollisuuksia saneerattuna. 
+
+Sen jälkeen, kun laki yrityksen saneerauksesta tuli voimaan, velkojat eivät enää ole voineet ajaa konkurssiin elinkelpoista yritystä. Saneerausmenettely syrjäyttää konkurssin, jos saneeraukselle on tuomioistuimen arvion mukaan olemassa edellytykset. 
+
+Konkurssi voidaan torjua tekemällä saneeraushakemus ennen kuin konkurssiinasettamispäätös on tehty. Samoin, jos saneeraushakemus on tehty ja yritystä haetaan konkurssiin, on konkurssihakemuksen käsittelyä lykättävä, kunnes päätös saneerausmenettelyn aloittamisesta on tehty. Konkurssimenettely voidaan jatkossa käynnistää uudelleen, mikäli velallinen laiminlyö maksuohjelman mukaiset velanmaksut tai osoittautuu maksukyvyttömäksi. 
+
+<b> Aineiston päivitysaikataulu </b> 
+
+Tilasto vireille tulleista yrityssaneerauksista ja käräjäoikeuksiin saapuneista yrityssaneerausasioista julkaistaan neljännesvuosittain. Päättyneitä asioita kuvaavat tiedot julkaistaan kerran vuodessa. 
+
+Tutustu valmisaineistojen <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/tutkimusaineistot/valmisaineistot/valmisaineistojen-paivitysaikataulu">  päivitysaikatauluun</a>. 
+
+<b> Aineiston käyttö ja tilaaminen </b> 
+
+Aineisto on tarkoitettu käytettäväksi FIONA-etäpalvelun kautta, ja se on linkitettävissä muihin henkilövalmisaineistoihin suojatun henkilönumeron avulla.   
+
+Valmisaineiston voi tilata tutkimuksen kohdejoukolle ja tarvittavalta ajanjaksolta. Kokonaisaineiston (kaikki muuttujat koko populaatiosta ja kaikilta saatavilla olevilta vuosilta) käyttöoikeus myönnetään vain, jos tutkimuksellinen tarve sitä erityisesti edellyttää. Lisäksi aineistosta voi tilata räätälöidyn version, joka sisältää vain osan muuttujista. 
+
+Aineisto on FIONA-etäkäyttöjärjestelmässä jaettuina vuosikansioihin tilastovuosittain. 
+
+<b> Lisätietoja  </b> 
+
+Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 
 ## Variables (42)
 

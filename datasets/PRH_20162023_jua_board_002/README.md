@@ -13,7 +13,7 @@
 
 ## Description
 
-PRH_BOARD-aineisto sisältää tietoja yritysten ja muiden organisaatioiden vastuuhenkilöistä, kuten toimitusjohtajista, hallitusten jäsenistä ja tilintarkastajista vuosilta 2016 - 2023. Aineisto pohjautuu Patentti- ja rekisterihallituksen (PRH) kaupparekisteripoiminnan tauluihin (Companrolesid_base ja Companyrolesid) vuodesta 2025 alkaen. Näitä tauluja ei hyödynnetä varsinaisessa tilastotoiminnassa.
+PRH_BOARD-aineisto sisältää tietoja yritysten ja muiden organisaatioiden vastuuhenkilöistä, kuten toimitusjohtajista, hallitusten jäsenistä ja tilintarkastajista vuosilta 2016 - 2025. Aineisto pohjautuu Patentti- ja rekisterihallituksen (PRH) kaupparekisteripoiminnan tauluihin (Companrolesid_base ja Companyrolesid) vuodesta 2025 alkaen. Näitä tauluja ei hyödynnetä varsinaisessa tilastotoiminnassa.
 
 Aiemmat vastuuhenkilöitä koskevat valmisaineistot (prh_011994122015 ja prh_012016072019) on koottu PRH:n Tilastokeskukselle toimittaman erillistoimituksen perusteella. 
 
@@ -23,9 +23,11 @@ Aineisto kattaa kaikki lähdeaineiston yhtiömuodot ja juridiset toimielimet. K�
 
 Yritystunnukset ja toimielimen roolien henkilökohtaiset tiedot on pseudonymisoitu. Aineistosta on poistettu vapaasti kirjoitetut kentät, kuten toiminnan tai oikaisun kuvaukset, jotka voivat sisältää yksilöiviä tietoja. Myös suurelta osin tyhjät kentät, kuten osakepääomaa koskevat tiedot, on jätetty pois.
 
-Yritysmuotoa ja toiminnan lopettamista koskevia tietoja ei ole sisällytetty kaupparekisteripoimintaan tietojen puutteellisuuden vuoksi. Näitä tietoja on saatavilla Tilastokeskuksen Yritys- ja toimipaikkarekisteriin pohjautuvasta FIRM_BASE-aineistosta, johon PRH_BOARD-aineisto on linkitettävissä Syrtun-muuttujan avulla.
+Yritysmuotoa ja toiminnan lopettamista koskevia tietoja ei ole sisällytetty kaupparekisteripoimintaan tietojen puutteellisuuden vuoksi. Näitä tietoja on saatavilla Tilastokeskuksen Yritys- ja toimipaikkarekisteriin pohjautuvasta FIRM_BASE-aineistosta, johon PRH_BOARD-aineisto on linkitettävissä yrtun_s-muuttujan avulla. Aikasarjassa 2016-2025 on mukana kaupparekisterin vastuutehtävien loppupäivämääriä aitoina kirjauksina, kun aikaisemmin arvot on toteutettu ohjelmallisesti puutteiden vuoksi. Samassa aineistossa tuplia on poistettu päivityksen yhteydessä.
 
 Aineiston poimintaan on vaikuttanut ilmoitusten käsittelyn ja järjestelmien muutokset eri aikaväleillä. Erityisesti uuden kaupparekisterin käsittelyjärjestelmän käyttöönotto toukokuussa 2014 muutti vastuuhenkilöiden eroilmoitusten käsittelyä. Tämän seurauksena hallituksen voimassaolon alkupäivämäärä voi määräytyä eri tavoin järjestelmän muutoksista riippuen. Historiatiedoissa voi esiintyä tietoteknisten ja käsittelyprosessien muutosten vuoksi puutteita tai virheitä.
+
+PRH Kaupparekisterin lähtödata on putsaamaton, eli kirjaukset ovat ilmoittajan antamassa alkuperäisessä muodossa. Muutoskirjaus yhteen sarakkeeseen tuottaa uuden rivin, joka sisältää muiden sarakkeiden arvot kopiona. 
 
 PRH ei vastaa aineistoon sisältyvien tietojen virheistä, katoamisista tai muuttumisesta eikä näistä mahdollisesti aiheutuvista vahingoista käyttäjälle tai kolmansille osapuolille. PRH ei myöskään vastaa Tilastokeskuksen aineistoon tekemistä muutoksista tai tarjoamista palveluista.
 

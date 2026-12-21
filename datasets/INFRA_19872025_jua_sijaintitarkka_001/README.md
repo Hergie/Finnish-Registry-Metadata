@@ -5,7 +5,7 @@
 - **Temporal coverage:** 1987-12-31 - 2025-12-31
 - **Published:** 2026-07-20
 - **Organisation:** Tilastokeskus
-- **Variable count:** 9
+- **Variable count:** 11
 - **Observation count:** —
 - **Population:** Kunkin vuoden viimeisenä päivänä Suomessa vakituisesti asuva väestö
 - **Source:** Digi- ja väestöviraston väestötietojärjestelmä. Koostettu henkilötietovaraston henkilö-vuosi- ja rakennus-tauluista.
@@ -44,7 +44,7 @@ Valmisaineiston voi tilata tutkimuksen kohdejoukolle ja tietylle ajanjaksolle.  
 <b> Lisätietoja </b> 
 Lisätietoja Tilastokeskuksen Tutkijapalveluista: tutkijapalvelut@stat.fi
 
-## Variables (9)
+## Variables (11)
 
 | Identifier | Name | Unit | Classification | Group |
 |---|---|---|---|---|
@@ -57,6 +57,8 @@ Lisätietoja Tilastokeskuksen Tutkijapalveluista: tutkijapalvelut@stat.fi
 | `rnro_s` | Suojattu rakennusnumero | — | — | — |
 | `prt_s` | Suojattu pysyvä rakennustunnus | — | — | — |
 | `rappu_s` | Suojattu rappukäytävän tunnus | — | — | — |
+| `euref_x` | Rakennuksen x-koordinaatti | — | — | — |
+| `euref_y` | Rakennuksen y-koordinaatti | — | — | — |
 
 ### Variable definitions
 
@@ -103,6 +105,14 @@ Pysyvä rakennustunnus yksilöi rakennuksen ja se säilyy rakennuksella koko rak
 #### `rappu_s` — Suojattu rappukäytävän tunnus
 
 Rakennuskohtainen suojattu rapputunnus on vain asutuilla kerros- ja rivitalohuoneistoilla vuodesta 2005 alkaen. Tieto puuttuu, jos rakennuksessa on vähemmän kuin kolme asuttua huoneistoa.
+
+#### `euref_x` — Rakennuksen x-koordinaatti
+
+Vähintään kolme vakituisessa asuinkäytössä olevaa huoneistoa sisältävän rakennuksen x-koordinaatti.
+
+#### `euref_y` — Rakennuksen y-koordinaatti
+
+Vähintään kolme vakituisessa asuinkäytössä olevaa huoneistoa sisältävän rakennuksen y-koordinaatti.
 
 ---
 

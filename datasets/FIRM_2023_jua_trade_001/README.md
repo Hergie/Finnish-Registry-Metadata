@@ -59,35 +59,102 @@ Suojattu yritys- ja yhteisötunnus eli Y-tunnus
 
 #### `EBOPS` — EBOPS
 
-PU:n palvelukoodi (EBOPS) (2013–) / Extended BoP Services (EBOPS) classification (2013-)
+PU:n palvelukoodi (EBOPS) (2013–) eli EBOPS luokituksen mukaiset palveluerät. Extended BoP Services (EBOPS) classification (2013-). 
+
+GA1         Välityskaupan, ketjukaupan, kolmikantakaupan sekä tehtaattoman tuotannon ostot
+GA2         Välityskaupan, ketjukaupan, kolmikantakaupan sekä tehtaattoman tuotannon myynnit
+GB1         Ulkomailta osteteut raaka-aineet ja tavarat, joita muokataan ulkomailla
+GB2         Ulkomaille myydyt tavarat, jotka on valmistettu ulkomailla
+GC1         Aluksiin ostetut tavarat satamissa
+GC2         Aluksiin ostetut lentokentillä
+GC3         Aluksiin ostetut tavarat muissa terminaaleissa
+GE1         Projektitoimitukset ulkomaille
+GE2         Projektitoimituksen kustannukset ulkomailla sisältäen tavaroiden viennin Suomesta
+GE3         Projektitoimitukset ulkomailta Suomeen
+SA	Teollisuustuotannon palvelut
+SB	Huolto- ja korjauspalvelut  (ei sisällä tietokoneita ja rakentamista)
+SC11	Meriliikenteen matkustajakuljetus
+SC12	Meriliikenteen rahtikuljetus
+SC13	Meriliikennettä palveleva toiminta
+SC21	Ilmaliikenteen matkustajakuljetus
+SC22	Ilmaliikenteen rahtikuljetus
+SC23	Ilmaliikennettä palveleva toiminta
+SC3B1	Rautatieliikenteen matkustajakuljetus
+SC3B2	Rautatieliikenteen rahtikuljetus
+SC3B3	Rautatieliikennettä palveleva toiminta
+SC3C1	Tieliikenteen matkustajakuljetus
+SC3C2	Tieliikenteen rahtikuljetus
+SC3C3	Tieliikennettä palveleva toiminta
+SC3D1	Sisävesiliikenteen matkustajakuljetus
+SC3D2	Sisävesiliikenteen rahtikuljetus
+SC3D3	Sisävesiliikennettä palveleva toiminta
+SC3G	Muu liikennettä tukeva ja palveleva toiminta
+SC4	Posti- ja kuriiripalvelut
+SG	Rahoituspalvelut
+SH1	Franchise- ja tavaramerkkien lisensiointimaksut
+SH2	Tutkimus- ja kehittämistoiminnan tulosten käyttölisenssit
+SH3	Ohjelmistojen jäljentämiseen ja jakeluun liittyvät lisenssit
+SH41	Audiovisuaalisten tuotteiden jäljennys- ja/tai jakelulisenssi
+SH42	Taidealan tuotteiden jäljentämis- ja/tai jakelulisenssi
+SI1	Televiestintäpalvelut
+SI21	Ohjelmistot
+SI22	Muut IT-palvelut
+SI23	Datan säilytys ja pilvipalvelut
+SI31	Uutistoimistopalvelut
+SI32	Muut tietopalvelut
+SJ111	Tutkimus- ja kehityspalvelut
+SJ1121	Patenttien myynti/osto
+SJ1122	Tutkimus- ja kehittämistyöhön perustuvien tekijänoikeuksien myynti/osto
+SJ1123	Teollisten menetelmien ja mallien myynti/osto
+SJ1124	Muu T&K omistusoikeuksien myynti/osto
+SJ12	Muu kehittäminen ja testaus
+SJ211	Lakiasiainpalvelut
+SJ212	Laskentatoimen, tilintarkastus-, kirjanpito- ja veroneuvontapalvelut (hallinnon palvelut)
+SJ213	Yritys- ja liikkeenjohdon konsultointi- ja suhdetoimintapalvelut
+SJ22	Mainonta, markkinatutkimus ja mielipidetutkimukset
+SJ311	Arkkitehtipalvelut
+SJ312	Insinööripalvelut
+SJ313	Tieteelliset ja muut tekniset palvelut
+SJ321	Jätteiden käsittely- ja puhdistuspalvelut
+SJ322	Maa-, metsä- ja kalatalouteen liittyvät palvelut
+SJ323	Kaivostoimintaan sekä öljyn- ja kaasunporaukseen liittyvät palvelut
+SJ33	Koneiden ja laitteiden vuokraus ilman käyttäjää (käyttöleasingpalvelut)
+SJ34	Kaupankäyntiin liittyvät palvelut
+SJ35	Muut liike-elämän palvelut
+SK11	Audiovisuaaliset palvelut
+SK12	Taidealan palvelut
+SK21	Terveyspalvelut
+SK22	Koulutuspalvelut
+SK23	Kulttuuri- ja virkistyspalvelut
+SK24	Muut henkilökohtaiset palvelut
 
 #### `BOPITEM` — BOPITEM
 
-Vanha palvelunimikkeistö (EBOPS, 3-numerotaso) (2008–2012)
+Vanha palvelunimikkeistö (EBOPS, 3-numerotaso) (2008–2012). Sisältää myös vanhoja, vanhoja, nykyistä EBOPS-luokitusta edeltäviä koodeja.
 
 #### `FLOW_ITS` — FLOW_ITS
 
-Palvelukaupan / globaalin tuotannon suunta / Direction of services trade / global production arrangements
+Palvelukaupan / globaalin tuotannon suunta. Direction of services trade / global production arrangements. 1=tuonti, 2=vienti, 0 ja 3 =globaali/tehtaaton tuotanto yms. Arvo vaihtunut 0->3 marraskuussa 2024.
 
 #### `CL_AREA_GEO_ITS` — CL_AREA_GEO_ITS
 
-Palvelukaupan / globaalin tuotannon vastinmaa / Counterpart country of services trade / global production arrangements
+Palvelukaupan / globaalin tuotannon vastinmaa. Counterpart country of services trade / global production arrangements
 
 #### `COUNTRY_GRP_ITS` — COUNTRY_GRP_ITS
 
-Kaupan vastinmaiden ryhmittely / Grouping of counterpart countries of trade
+Kaupan vastinmaiden ryhmittely. Grouping of counterpart countries of trade
 
 #### `STAT_VALUE_ITS` — STAT_VALUE_ITS
 
-Palvelukaupan / globaalin tuotannon arvo / Value of services trade / global production arrangements
+Palvelukaupan / globaalin tuotannon arvo euroina. Value of services trade / global production arrangements in euros
 
 #### `ITS_TYPE` — ITS_TYPE
 
-Kauppatiedon tyyppi (havaittu tai imputoitu) / Type of trade information (observed or imputed)
+Kauppatiedon tyyppi (havaittu tai imputoitu). Type of trade information (observed or imputed). 1=observed, 2=imputed
 
 #### `QUARTER` — QUARTER
 
-Vuosineljännes / Quater
+Vuosineljännes. Quater
 
 ---
 

@@ -12,11 +12,29 @@
 
 ## Description
 
-FIRM_BASE-aineisto sisältää yritystietovaraston oikeudellisten yksiköiden kuukausittain päivittyvät taustatiedot, jotka pohjautuvat Verohallinnon asiakastietokantaan ja Tilastokeskuksen yritysrekisterin päättelyihin. Luokitus- ym. tiedot sisältävät tietojen muutoshistorian koko voimassaoloajaltaan. Tutkimusaineiston tiedot päivittyvät noin 45 päivän viiveellä.
- 
-Aineisto sisältää perustietoja mm. yritysten ja julkisyhteisöjen toimialasta, kotikunnasta, oikeudellisesta muodosta, sektoriluokasta, omistajatyypistä ja alv-velvollisuudesta. 
+FIRM_BASE oikeudellisten yksiköiden perustiedot -aineisto sisältää tietoa muun muassa yritysten ja julkisyhteisöjen toimialasta, kotikunnasta, oikeudellisesta muodosta, sektoriluokasta, omistajatyypistä ja alv-velvollisuudesta. 
 
-Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
+<b>Valmisaineiston tarkentava nimi </b> 
+
+Oikeudellisten yksiköiden taustatiedot, sisältäen kuukausittain päivittyviä perustietoja yrityksistä ja julkisyhteisöistä yritysrekisteristä ja Verohallinnon asiakastietokannasta. 
+
+<b> Aineiston perusjoukko, koostaminen ja tietolähteet </b> 
+
+FIRM_BASE-aineisto sisältää yritystietovaraston oikeudellisten yksiköiden kuukausittain päivittyvät taustatiedot, jotka pohjautuvat Verohallinnon asiakastietokantaan ja Tilastokeskuksen yritysrekisterin päättelyihin. Luokitus- ym. tiedot sisältävät tietojen muutoshistorian koko voimassaoloajaltaan. Tutkimusaineiston tiedot päivittyvät noin 45 päivän viiveellä. 
+
+<b> Aineiston päivitysaikataulu </b> 
+
+Tutustu valmisaineistojen <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/tutkimusaineistot/valmisaineistot/valmisaineistojen-paivitysaikataulu">  päivitysaikatauluun</a>. 
+
+ 
+
+<b> Aineiston käyttö ja tilaaminen </b> 
+
+Aineisto on tarkoitettu käytettäväksi FIONA-etäpalvelun kautta, ja se on linkitettävissä suojatuilla tunnuksilla muihin valmisaineistoihin. Käyttölupaa aineistoon haetaan Tilastokeskuksesta <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/ohjeet-tutkijoille/miten-saat-aineistot-kayttoosi"> Tilastokeskuksesta</a>. 
+
+<b> Lisätietoja </b>   
+
+Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 
 ## Variables (70)
 

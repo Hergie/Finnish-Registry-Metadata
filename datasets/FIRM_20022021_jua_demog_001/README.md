@@ -13,13 +13,34 @@
 
 ## Description
 
-Yritystietovaraston (YTY) demografia-taulun tiedot on suojattu tutkimuskäyttöön. Aineisto sisältää yritysten demografiatietoja vuosilta 2002-2023. Vanhempien vuosien tiedot on konvertoitu vanhasta yritysrekisterijärjestelmästä (-2012 asti). Laatu paranee tietojärjestelmäuudistuksen myötä vuodesta 2013 lähtien. Tiedot voivat päivittyä myös takautuvasti tietojen vuosipäivityksen yhteydessä. 
+Yritysten demografiatiedot –aineisto sisältää yritysten demografiatietoja, kuten aloitus, lopetus, edeltäjät ja seuraajat. 
 
-Aloitusten ja lopetusten aitouksia tarkistava prosessi käy karkeaa päättelyä soveltaen läpi kaikki yritystietovaraston yksiköt. Myös julkisen sektorin yksiköt ovat mukana. Automaattisen tarkistuksen lisäksi noin 100 aloitusta ja lopetusta yhteensä on tarkistettu vuosittain käsin. Viime vuosina noin yli 20 henkilön aloitukset on tarkistettu käsin. Tarvittaessa tarkistuksessa käytetään hallinnollisia lähteitä apuna, esim. VILMTK-verohallinnon vuosi-ilmoitusaineistoa.
+<b>Valmisaineiston tarkentava nimi </b> 
 
-Huom. aloituspäivämäärät vuosilla 2002 ja 2003 voivat olla virheellisiä laskentatavan vuoksi.
+Yritystietovaraston yritysten demografiatietoja, sisältäen aloitus- ja lopetustietoja sekä edeltäjä- ja seuraajayrityksen tietoja 
 
-Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
+<b> Aineiston koostaminen, tietolähteet ja perusjoukko </b> 
+
+Yritystietovaraston demografiataulun tiedot on suojattu tutkimuskäyttöön. Aineisto sisältää yritysten demografiatietoja vuodesta 2002. Vanhempien vuosien tiedot on konvertoitu vanhasta yritysrekisterijärjestelmästä (-2012 asti). Laatu paranee tietojärjestelmäuudistuksen myötä vuodesta 2013 lähtien. Tiedot voivat päivittyä myös takautuvasti tietojen vuosipäivityksen yhteydessä. 
+
+<b> Huomioitavaa aineistosta ja sen käytöstä </b> 
+
+Aloitusten ja lopetusten aitouksia tarkistava prosessi käy karkeaa päättelyä soveltaen läpi kaikki yritystietovaraston yksiköt. Myös julkisen sektorin yksiköt ovat mukana. Automaattisen tarkistuksen lisäksi noin 100 aloitusta ja lopetusta yhteensä on tarkistettu vuosittain käsin. Viime vuosina noin yli 20 henkilön aloitukset on tarkistettu käsin. Tarvittaessa tarkistuksessa käytetään hallinnollisia lähteitä apuna, esim. VILMTK-verohallinnon vuosi-ilmoitusaineistoa. 
+ 
+Huom. aloituspäivämäärät vuosilla 2002 ja 2003 voivat olla virheellisiä laskentatavan vuoksi. 
+ 
+<b> Aineiston päivitysaikataulu </b> 
+
+Tutustu valmisaineistojen <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/tutkimusaineistot/valmisaineistot/valmisaineistojen-paivitysaikataulu">  päivitysaikatauluun</a>. 
+
+<b> Aineiston käyttö ja tilaaminen </b> 
+
+Aineisto on tarkoitettu käytettäväksi FIONA-etäpalvelun kautta, ja se on linkitettävissä suojatuilla tunnuksilla muihin valmisaineistoihin. Käyttölupaa aineistoon haetaan Tilastokeskuksesta <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/ohjeet-tutkijoille/miten-saat-aineistot-kayttoosi"> Tilastokeskuksesta</a>.
+
+
+<b> Lisätietoja </b> 
+
+Kysymykset valmisaineistosta ja koko tietosisällöstä voi osoittaa Tilastokeskuksen tutkijapalveluihin tutkijapalvelut@stat.fi.
 
 ## Variables (13)
 

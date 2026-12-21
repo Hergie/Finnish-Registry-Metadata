@@ -177,7 +177,7 @@ Koulutustiedon loppumispvm ('11.11.2222' = jatkuu)
 
 **Group:** YHAMM
 
-ISCO-pohjainen ammatti. Ammattiluokitus https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
+ISCO-pohjainen ammatti. Ammattikoodeja voi pyytää tutkijapalveluista sähköpostitse.
 
 #### `muupv1` — alkamispvm
 

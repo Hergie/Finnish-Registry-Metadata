@@ -19,7 +19,7 @@
     {
       "identifier": "EBOPS",
       "variablename": "EBOPS",
-      "conceptdef": "PU:n palvelukoodi (EBOPS) (2013–) / Extended BoP Services (EBOPS) classification (2013-)",
+      "conceptdef": "PU:n palvelukoodi (EBOPS) (2013–) eli EBOPS luokituksen mukaiset palveluerät. Extended BoP Services (EBOPS) classification (2013-). \n\nGA1         Välityskaupan, ketjukaupan, kolmikantakaupan sekä tehtaattoman tuotannon ostot\nGA2         Välityskaupan, ketjukaupan, kolmikantakaupan sekä tehtaattoman tuotannon myynnit\nGB1         Ulkomailta osteteut raaka-aineet ja tavarat, joita muokataan ulkomailla\nGB2         Ulkomaille myydyt tavarat, jotka on valmistettu ulkomailla\nGC1         Aluksiin ostetut tavarat satamissa\nGC2         Aluksiin ostetut lentokentillä\nGC3         Aluksiin ostetut tavarat muissa terminaaleissa\nGE1         Projektitoimitukset ulkomaille\nGE2         Projektitoimituksen kustannukset ulkomailla sisältäen tavaroiden viennin Suomesta\nGE3         Projektitoimitukset ulkomailta Suomeen\nSA\tTeollisuustuotannon palvelut\nSB\tHuolto- ja korjauspalvelut  (ei sisällä tietokoneita ja rakentamista)\nSC11\tMeriliikenteen matkustajakuljetus\nSC12\tMeriliikenteen rahtikuljetus\nSC13\tMeriliikennettä palveleva toiminta\nSC21\tIlmaliikenteen matkustajakuljetus\nSC22\tIlmaliikenteen rahtikuljetus\nSC23\tIlmaliikennettä palveleva toiminta\nSC3B1\tRautatieliikenteen matkustajakuljetus\nSC3B2\tRautatieliikenteen rahtikuljetus\nSC3B3\tRautatieliikennettä palveleva toiminta\nSC3C1\tTieliikenteen matkustajakuljetus\nSC3C2\tTieliikenteen rahtikuljetus\nSC3C3\tTieliikennettä palveleva toiminta\nSC3D1\tSisävesiliikenteen matkustajakuljetus\nSC3D2\tSisävesiliikenteen rahtikuljetus\nSC3D3\tSisävesiliikennettä palveleva toiminta\nSC3G\tMuu liikennettä tukeva ja palveleva toiminta\nSC4\tPosti- ja kuriiripalvelut\nSG\tRahoituspalvelut\nSH1\tFranchise- ja tavaramerkkien lisensiointimaksut\nSH2\tTutkimus- ja kehittämistoiminnan tulosten käyttölisenssit\nSH3\tOhjelmistojen jäljentämiseen ja jakeluun liittyvät lisenssit\nSH41\tAudiovisuaalisten tuotteiden jäljennys- ja/tai jakelulisenssi\nSH42\tTaidealan tuotteiden jäljentämis- ja/tai jakelulisenssi\nSI1\tTeleviestintäpalvelut\nSI21\tOhjelmistot\nSI22\tMuut IT-palvelut\nSI23\tDatan säilytys ja pilvipalvelut\nSI31\tUutistoimistopalvelut\nSI32\tMuut tietopalvelut\nSJ111\tTutkimus- ja kehityspalvelut\nSJ1121\tPatenttien myynti/osto\nSJ1122\tTutkimus- ja kehittämistyöhön perustuvien tekijänoikeuksien myynti/osto\nSJ1123\tTeollisten menetelmien ja mallien myynti/osto\nSJ1124\tMuu T&K omistusoikeuksien myynti/osto\nSJ12\tMuu kehittäminen ja testaus\nSJ211\tLakiasiainpalvelut\nSJ212\tLaskentatoimen, tilintarkastus-, kirjanpito- ja veroneuvontapalvelut (hallinnon palvelut)\nSJ213\tYritys- ja liikkeenjohdon konsultointi- ja suhdetoimintapalvelut\nSJ22\tMainonta, markkinatutkimus ja mielipidetutkimukset\nSJ311\tArkkitehtipalvelut\nSJ312\tInsinööripalvelut\nSJ313\tTieteelliset ja muut tekniset palvelut\nSJ321\tJätteiden käsittely- ja puhdistuspalvelut\nSJ322\tMaa-, metsä- ja kalatalouteen liittyvät palvelut\nSJ323\tKaivostoimintaan sekä öljyn- ja kaasunporaukseen liittyvät palvelut\nSJ33\tKoneiden ja laitteiden vuokraus ilman käyttäjää (käyttöleasingpalvelut)\nSJ34\tKaupankäyntiin liittyvät palvelut\nSJ35\tMuut liike-elämän palvelut\nSK11\tAudiovisuaaliset palvelut\nSK12\tTaidealan palvelut\nSK21\tTerveyspalvelut\nSK22\tKoulutuspalvelut\nSK23\tKulttuuri- ja virkistyspalvelut\nSK24\tMuut henkilökohtaiset palvelut",
       "measunit": null,
       "classification": null,
       "variablegroups": null
@@ -27,7 +27,7 @@
     {
       "identifier": "BOPITEM",
       "variablename": "BOPITEM",
-      "conceptdef": "Vanha palvelunimikkeistö (EBOPS, 3-numerotaso) (2008–2012)",
+      "conceptdef": "Vanha palvelunimikkeistö (EBOPS, 3-numerotaso) (2008–2012). Sisältää myös vanhoja, vanhoja, nykyistä EBOPS-luokitusta edeltäviä koodeja.",
       "measunit": null,
       "classification": null,
       "variablegroups": null
@@ -35,7 +35,7 @@
     {
       "identifier": "FLOW_ITS",
       "variablename": "FLOW_ITS",
-      "conceptdef": "Palvelukaupan / globaalin tuotannon suunta / Direction of services trade / global production arrangements ",
+      "conceptdef": "Palvelukaupan / globaalin tuotannon suunta. Direction of services trade / global production arrangements. 1=tuonti, 2=vienti, 0 ja 3 =globaali/tehtaaton tuotanto yms. Arvo vaihtunut 0->3 marraskuussa 2024.",
       "measunit": null,
       "classification": null,
       "variablegroups": null
@@ -43,7 +43,7 @@
     {
       "identifier": "CL_AREA_GEO_ITS",
       "variablename": "CL_AREA_GEO_ITS",
-      "conceptdef": "Palvelukaupan / globaalin tuotannon vastinmaa / Counterpart country of services trade / global production arrangements ",
+      "conceptdef": "Palvelukaupan / globaalin tuotannon vastinmaa. Counterpart country of services trade / global production arrangements ",
       "measunit": null,
       "classification": null,
       "variablegroups": null
@@ -51,7 +51,7 @@
     {
       "identifier": "COUNTRY_GRP_ITS",
       "variablename": "COUNTRY_GRP_ITS",
-      "conceptdef": "Kaupan vastinmaiden ryhmittely / Grouping of counterpart countries of trade",
+      "conceptdef": "Kaupan vastinmaiden ryhmittely. Grouping of counterpart countries of trade",
       "measunit": null,
       "classification": null,
       "variablegroups": null
@@ -59,7 +59,7 @@
     {
       "identifier": "STAT_VALUE_ITS",
       "variablename": "STAT_VALUE_ITS",
-      "conceptdef": "Palvelukaupan / globaalin tuotannon arvo / Value of services trade / global production arrangements ",
+      "conceptdef": "Palvelukaupan / globaalin tuotannon arvo euroina. Value of services trade / global production arrangements in euros",
       "measunit": null,
       "classification": null,
       "variablegroups": null
@@ -67,7 +67,7 @@
     {
       "identifier": "ITS_TYPE",
       "variablename": "ITS_TYPE",
-      "conceptdef": "Kauppatiedon tyyppi (havaittu tai imputoitu) / Type of trade information (observed or imputed)  ",
+      "conceptdef": "Kauppatiedon tyyppi (havaittu tai imputoitu). Type of trade information (observed or imputed). 1=observed, 2=imputed",
       "measunit": null,
       "classification": null,
       "variablegroups": null
@@ -75,7 +75,7 @@
     {
       "identifier": "QUARTER",
       "variablename": "QUARTER",
-      "conceptdef": "Vuosineljännes / Quater",
+      "conceptdef": "Vuosineljännes. Quater",
       "measunit": null,
       "classification": null,
       "variablegroups": null

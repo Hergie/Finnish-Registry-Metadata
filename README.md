@@ -1,6 +1,6 @@
 # Finnish Registry Metadata
 
-Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-12-14.
+Local mirror of Statistics Finland's **Taika** research-data catalogue ([taika.stat.fi](https://taika.stat.fi/)) — 331 datasets, last upstream change 2026-12-21.
 
 A scheduled GitHub Actions job checks Taika every Monday and commits only when something actually changed, so an older date here means upstream has been stable, not that the mirror has been abandoned. The [workflow runs](https://github.com/Hergie/Finnish-Registry-Metadata/actions/workflows/refresh-catalogue.yml) are the record of when checks happened.
 
@@ -233,7 +233,7 @@ Do not hand-edit `raw/` or `datasets/` — both trees are regenerated.
 | `FOLK_20052023_jua_tyovk24_001.xml` | FOLK_JAKSOTIEDOT: työvoimakoulutus | 2005-01-01 - 2024-12-31 | 5 | — | [→](./datasets/FOLK_20052023_jua_tyovk24_001/README.md) |
 | `FOLK_20192025_jua_VAKA_001.xml` | FOLK_VAKA Varhaiskasvatus | 2019-01-01 - 2024-12-31 | 20 | — | [→](./datasets/FOLK_20192025_jua_VAKA_001/README.md) |
 | `INFRA_19872022_jua_sijainti_001.xml` | INFRA_SIJAINTI Sijaintitiedot | 1987-12-31 - 2025-12-31 | 8 | — | [→](./datasets/INFRA_19872022_jua_sijainti_001/README.md) |
-| `INFRA_19872025_jua_sijaintitarkka_001.xml` | INFRA_SIJAINTI_TARKKA Sijaintitiedot tarkka | 1987-12-31 - 2025-12-31 | 9 | — | [→](./datasets/INFRA_19872025_jua_sijaintitarkka_001/README.md) |
+| `INFRA_19872025_jua_sijaintitarkka_001.xml` | INFRA_SIJAINTI_TARKKA Sijaintitiedot tarkka | 1987-12-31 - 2025-12-31 | 11 | — | [→](./datasets/INFRA_19872025_jua_sijaintitarkka_001/README.md) |
 | `KEHA_2022_jua_URA_002.xml` | KEHA_URA-aineisto | 2000-01-01 - 2024-12-31 | 39 | — | [→](./datasets/KEHA_2022_jua_URA_002/README.md) |
 | `KELA_20172018_jua_perustulojaksot_001.xml` | KELA_perustulorekisteri, Perustulojaksot | 2017-01-01 - 2018-12-31 | 8 | — | [→](./datasets/KELA_20172018_jua_perustulojaksot_001/README.md) |
 | `KELA_20172018_jua_perustulokokeilunkohdejoukko_001.xml` | KELA_perustulorekisteri, Perustulokokeilun kohdejoukko | 2017-01-01 - 2018-12-31 | 4 | — | [→](./datasets/KELA_20172018_jua_perustulokokeilunkohdejoukko_001/README.md) |

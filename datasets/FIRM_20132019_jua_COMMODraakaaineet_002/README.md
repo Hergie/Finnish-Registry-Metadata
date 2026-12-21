@@ -14,27 +14,50 @@
 
 ## Description
 
-Teollisuustuotannon aineet ja tarvikkeet -kyselyaineisto sisältää ostotietoja teollisuustuotannossa tavaroiden valmistukseen käytettävistä aineista ja tarvikkeista. Ostotiedot kysytään tiedonantajilta nimikekohtaisesti. Tilastovuodesta 2013 alkaen tiedot on kerätty vain parittomilta vuosilta eli joka toinen vuosi. Sitä ennen tiedot kerättiin vuosittain. 
+Teollisuustuotannon aineet ja tarvikkeet -kyselyaineisto sisältää ostotietoja teollisuustuotannossa tavaroiden valmistukseen käytettävistä aineista ja tarvikkeista. 
+
+<b>Valmisaineiston tarkentava nimi </b> 
+
+Teollisuustuotannon aineet ja tarvikkeet -kysely teollisuustuotannon ostotiedoista tavaroiden valmistukseen, päätoimialat kaivostoiminta, louhinta, ja teollisuus. 
+
+<b> Aineiston koostaminen, tietolähteet ja perusjoukko </b> 
+
+Ostotiedot kysytään tiedonantajilta nimikekohtaisesti. Tilastovuodesta 2013 alkaen tiedot on kerätty vain parittomilta vuosilta eli joka toinen vuosi. Sitä ennen tiedot kerättiin vuosittain. 
+
+Teollisuustuotannon aineet ja tarvikkeet -kysely kattaa toimialaluokituksen (TOL) 2008 päätoimialat ”B Kaivostoiminta ja louhinta” ja ”C Teollisuus”. Tiedustelussa ovat pääsääntöisesti mukana kaikki vähintään 20 henkilön yritykset (oikeudelliset yksiköt), joilla on toimipaikkoja teollisella toimialalla (B tai C). Tiedonantoyksikköinä ovat yritykset (oikeudelliset yksiköt) tai niiden toimipaikat. Tiedustelun piiriin kuuluvat myös alihankintayritykset, jotka suorittavat sopimukseen perustuvaa valmistusta toisen yrityksen tilauksesta. Kohdejoukon koko on tilastovuosittain ollut 2 000–2 400 yritystä/toimipaikkaa. Vastausprosentti on vaihdellut 60–70 prosentin välillä. 
+ 
+Tiedustelu koskee vain Suomessa tapahtuneen teollisuustuotannon aineita ja tarvikkeita.  
+
+Teollisuustuotannon aineet ja tarvikkeet -kyselyn kohdejoukko poimitaan Teollisuuden hyödyketiedustelun tiedonantoyksiköistä. Tilastovuodesta 2017 alkaen aine- ja tarvikekysely on ollut oma erillinen tiedustelunsa. Sitä ennen se tehtiin hyödyketiedustelun yhteydessä. Tilastovuosien 2017 ja 2019 osalta aine- ja tarvikeostot on kuitenkin yhä kysytty pieneltä yritysjoukolta hyödyketiedustelun yhteydessä tilastovuotta seuraavan vuoden keväällä, kun varsinainen aine- ja tarvikekysely on tehty vasta syksyllä. 
+ 
+Tiedot kerätään toimipaikoilta tai niiden yhdistelmiltä eli toimipaikkayhdistelmiltä. Toimipaikkayhdistelmien tiedot esitetään aineistossa toimipaikkaistettuina, eli jaettuina ohjelmallisesti yrityksen (oikeudellisten yksiköiden) eri toimipaikoille. 
+
+<b> Huomioitavaa aineistosta ja sen käytöstä </b> 
 
 Tilastokeskuksen yritystilastojärjestelmän muutos heikensi hieman tietojen vertailtavuutta ennen ja jälkeen tilastovuoden 2013. 
 
-Teollisuustuotannon aineet ja tarvikkeet -kysely kattaa toimialaluokituksen (TOL) 2008 päätoimialat ”B Kaivostoiminta ja louhinta” ja ”C Teollisuus”. Tiedustelussa ovat pääsääntöisesti mukana kaikki vähintään 20 henkilön yritykset (oikeudelliset yksiköt), joilla on toimipaikkoja teollisella toimialalla (B tai C). Tiedonantoyksikköinä ovat yritykset (oikeudelliset yksiköt) tai niiden toimipaikat. Tiedustelun piiriin kuuluvat myös alihankintayritykset, jotka suorittavat sopimukseen perustuvaa valmistusta toisen yrityksen tilauksesta. Kohdejoukon koko on tilastovuosittain ollut 2 000−2 400 yritystä/toimipaikkaa. Vastausprosentti on vaihdellut 60−70 prosentin välillä. 
+Aine- ja tarviketietojen laatu ja kattavuus on huonompi kuin tuotantotietojen eikä niihin tehdä imputointeja vastaavasti. 
 
-Tiedustelu koskee vain Suomessa tapahtuneen teollisuustuotannon aineita ja tarvikkeita. Aine- ja tarviketietojen laatu ja kattavuus on huonompi kuin tuotantotietojen eikä niihin tehdä imputointeja vastaavasti.
+Ostetuilla aineilla ja tarvikkeilla tarkoitetaan kalenterivuoden aikana, teollisuustuotannossa tavaroiden valmistusta varten, oikeudellisen yksikön (Y-tunnus) ulkopuolelta ostettuja aineita ja tarvikkeita (raaka-aineita, puolivalmisteita, lisäaineita ja tarvikkeita) riippumatta niiden käyttövuodesta. 
 
-Ostetuilla aineilla ja tarvikkeilla tarkoitetaan kalenterivuoden aikana, teollisuustuotannossa tavaroiden valmistusta varten, oikeudellisen yksikön (Y-tunnus) ulkopuolelta ostettuja aineita ja tarvikkeita (raaka-aineita, puolivalmisteita, lisäaineita ja tarvikkeita) riippumatta niiden käyttövuodesta.
-
-Aine- ja tarvikeostoista kysytään nimike- ja arvotiedot. Ostetuista aineista ja tarvikkeista pyydetään ilmoittamaan tärkeimmät (arvoltaan suurimmat) siten, että ne yhteensä kattavat ainakin 80 prosenttia kaikista aine- ja tarvikeostoista.
-
-Teollisuustuotannon aineet ja tarvikkeet -kyselyn kohdejoukko poimitaan Teollisuuden hyödyketiedustelun tiedonantoyksiköistä. Tilastovuodesta 2017 alkaen aine- ja tarvikekysely on ollut oma erillinen tiedustelunsa. Sitä ennen se tehtiin hyödyketiedustelun yhteydessä. Tilastovuosien 2017 ja 2019 osalta aine- ja tarvikeostot on kuitenkin yhä kysytty pieneltä yritysjoukolta hyödyketiedustelun yhteydessä tilastovuotta seuraavan vuoden keväällä, kun varsinainen aine- ja tarvikekysely on tehty vasta syksyllä. 
-
-Tiedot kerätään toimipaikoilta tai niiden yhdistelmiltä eli toimipaikkayhdistelmiltä. Toimipaikkayhdistelmien tiedot esitetään aineistossa toimipaikkaistettuina, eli jaettuina ohjelmallisesti yrityksen (oikeudellisten yksiköiden) eri toimipaikoille. 
+Aine- ja tarvikeostoista kysytään nimike- ja arvotiedot. Ostetuista aineista ja tarvikkeista pyydetään ilmoittamaan tärkeimmät (arvoltaan suurimmat) siten, että ne yhteensä kattavat ainakin 80 prosenttia kaikista aine- ja tarvikeostoista. 
 
 Tilastovuotta 2019 edeltävissä tiedonkeruissa kysyttiin myös aine- ja tarvikeostojen määrät nimikekohtaisesti. Erikseen määritellyistä aine- ja tarvikenimikkeistä kysyttiin lisäksi kokonaiskäytön määrä (ei arvoa) kalenterivuoden aikana riippumatta niiden osto- tai hankintavuodesta. Kokonaiskäyttöön sisältyivät yrityksen (oikeudellisen yksikön) ulkopuolelta ostetut aineet ja tarvikkeet sekä omassa yrityksessä jatkojalostettavaksi valmistetut tuotteet. Vastausrasitteen pienentämiseksi määrätietojen kysymisestä on luovuttu tilastovuodesta 2019 lähtien. 
 
-Tilastovuonna 2019 tehtiin myös nimikkeistövaihdos. Nimikkeistö vaihdettiin Tilastokeskuksen omasta CPA (Classification of Products by Activity) -tuoteluokitukseen pohjautuvasta luokituksesta CN-luokitukseen (Combined Nomenclature). CN luokitus on Euroopan yhteisön yhdistetty tavaranimikkeistö, jota käytetään tavaroiden ulkomaankaupan tilastoinnissa. Tilastovuotta 2019 aikaisemmissa aineistoissa on käytössä entinen luokitus.
-   
-Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@tilastokeskus.fi.
+Tilastovuonna 2019 tehtiin myös nimikkeistövaihdos. Nimikkeistö vaihdettiin Tilastokeskuksen omasta CPA (Classification of Products by Activity) -tuoteluokitukseen pohjautuvasta luokituksesta CN-luokitukseen (Combined Nomenclature). CN luokitus on Euroopan yhteisön yhdistetty tavaranimikkeistö, jota käytetään tavaroiden ulkomaankaupan tilastoinnissa. Tilastovuotta 2019 aikaisemmissa aineistoissa on käytössä entinen luokitus. 
+
+<b> Aineiston päivitysaikataulu </b> 
+
+Tutustu valmisaineistojen <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/tutkimusaineistot/valmisaineistot/valmisaineistojen-paivitysaikataulu">  päivitysaikatauluun</a>. 
+ 
+
+<b> Aineiston käyttö ja tilaaminen </b> 
+
+Aineisto on tarkoitettu käytettäväksi FIONA-etäpalvelun kautta, ja se on linkitettävissä suojatuilla tunnuksilla muihin valmisaineistoihin. Käyttölupaa aineistoon haetaan Tilastokeskuksesta <a href="https://stat.fi/fi/palvelut/palvelut-tutkijoille/ohjeet-tutkijoille/miten-saat-aineistot-kayttoosi"> Tilastokeskuksesta</a>. 
+
+<b> Lisätietoja  </b> 
+
+Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi
 
 ## Variables (11)
 

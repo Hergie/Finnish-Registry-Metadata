@@ -151,12 +151,17 @@ Jos työsuhde on määräaikanen saa arvon 0, jos toistaiseksi voimassaoleva saa
 
 #### `TEMPORARINESS_GROUNDS_CODE` — Tyaajan maaraytymisen peruste koodi
 
-10000939	Muu määräaikaisuus
-10002104	Tuntematon
-17917	Kausityö
-17918	Sijaisuus
-17919	Projektityö
-17954	Lähetetty
+10000939   Muu määräaikaisuus
+
+10002104   Tuntematon
+
+17917   Kausityö
+
+17918   Sijaisuus
+
+17919   Projektityö
+
+17954   Lähetetty
 
 #### `COLLECTIVE_AGREEMENT_CODE` — Työehtosopimus koodi
 

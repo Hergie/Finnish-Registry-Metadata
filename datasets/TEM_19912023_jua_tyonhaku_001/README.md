@@ -329,7 +329,7 @@ Työllistämisen alkamispvm
 
 **Group:** YSIJOIT
 
-ISCO-pohjainen työllistämisen ammatti, ISCO-pohjainen ammatti. Ammattiluokitus: https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
+ISCO-pohjainen työllistämisen ammatti. Ammattikoodeja voi pyytää tutkijapalveluista sähköpostitse.
 
 #### `eupnos` — ESR-projektikoodi
 
@@ -480,7 +480,7 @@ Henkilön tyllistämisen (välitys) työsuhteen alkamispvm
 
 **Group:** YTVALIT
 
-ISCO-pohjainen välitysammatti. https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
+ISCO-pohjainen välitysammatti. Ammattikoodeja voi pyytää tutkijapalveluista sähköpostitse.
 
 #### `ilmno` — Työpaikkailmoitusnumero
 
@@ -550,7 +550,7 @@ Työkokeilun loppupvm
 
 **Group:** YTKOKE
 
-ISCO-pohjainen kokeilun ammatti (v. 2014 alkaen) https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
+ISCO-pohjainen kokeilun ammatti (v. 2014 alkaen). Ammattikoodeja voi pyytää tutkijapalveluista sähköpostitse.
 
 #### `kokeilu` — Työkokeilun laji
 
@@ -589,7 +589,7 @@ Työvoimakoulutuksen alkamispäivä
 
 **Group:** YTYOKOU
 
-ISCO-pohjainen työvoimakoulutuksen sijoittumisammatti. Ammattiluokitus: https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
+ISCO-pohjainen työvoimakoulutuksen sijoittumisammatti. Ammattikoodeja voi pyytää tutkijapalveluista sähköpostitse.
 
 #### `hapvm` — Koulutukseen hakupäivä
 
@@ -753,7 +753,7 @@ P=kurssi on peruutettu, muutoin null
 
 **Group:** YHTKAMM
 
-ISCO-pohjaiset henkilön aikaisemmat tavoiteammatit. Ammattiluokitus: https://stat.fi/fi/luokitukset/ammatti/ammatti_1_20100101
+ISCO-pohjaiset henkilön aikaisemmat tavoiteammatit. Ammattikoodeja voi pyytää tutkijapalveluista sähköpostitse.
 
 #### `muupv2` — Muutospäivä
 
