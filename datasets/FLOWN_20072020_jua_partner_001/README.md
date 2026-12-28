@@ -36,7 +36,7 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 | Identifier | Name | Unit | Classification | Group |
 |---|---|---|---|---|
 | `yrtun_astunnus_s` | Suojattu yhtymän Y-tunnus | — | — | — |
-| `hid_e` | Suojattu osakkaan yksilöivä tunniste | — | — | — |
+| `hid_e_astunnus2` | Suojattu osakkaan yksilöivä tunniste | — | — | — |
 | `yrtun_astunnus2_s` | Suojattu osakkaan Y-tunnus | — | — | — |
 | `astunnus2_s` | Suojattu osakkaan muu tunnus | — | — | — |
 | `vuosi` | Vuosi | — | — | — |
@@ -60,7 +60,7 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 
 #### `yrtun_astunnus_s` — Suojattu yhtymän Y-tunnus
 
-#### `hid_e` — Suojattu osakkaan yksilöivä tunniste
+#### `hid_e_astunnus2` — Suojattu osakkaan yksilöivä tunniste
 
 Tilastokeskuksessa muodostettu suojattu henkilön yksilöivä tunniste, joka on sama kaikissa henkilövalmisaineistoissa. Yhtenäisesti suojattu hid_e -tunnus mahdollistaa henkilöä koskevien tietojen yhdistämisen eri vuosien ja aineistojen välillä. Korvaa muuttujan shnro_astunnus2.
 

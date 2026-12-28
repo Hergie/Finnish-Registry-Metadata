@@ -36,7 +36,7 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 
 | Identifier | Name | Unit | Classification | Group |
 |---|---|---|---|---|
-| `hid_e` | Osingon saajan suojattu henkilön yksilöivä tunniste | — | — | — |
+| `saa_hid_e` | Osingon saajan suojattu henkilön yksilöivä tunniste | — | — | — |
 | `saa_yrtun_s` | Osingon saajan suojattu y-tunnus | — | — | — |
 | `mak_yrtun_s` | Osingon maksajan suojattu y-tunnus | — | — | — |
 | `saalaji` | Saajalaji, henkilo/yritys | — | — | — |
@@ -56,7 +56,7 @@ Lisätietoja Tilastokeskuksen tutkijapalveluista: tutkijapalvelut@stat.fi.
 
 ### Variable definitions
 
-#### `hid_e` — Osingon saajan suojattu henkilön yksilöivä tunniste
+#### `saa_hid_e` — Osingon saajan suojattu henkilön yksilöivä tunniste
 
 Tilastokeskuksessa muodostettu suojattu henkilön yksilöivä tunniste, joka on sama kaikissa henkilövalmisaineistoissa. Yhtenäisesti suojattu hid_e -tunnus mahdollistaa henkilöä koskevien tietojen yhdistämisen eri vuosien ja aineistojen välillä. Korvaa muuttujan saa_shnro.
 
